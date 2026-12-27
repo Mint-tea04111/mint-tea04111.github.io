@@ -1,0 +1,1140 @@
+{
+  "version": "5.0.0",
+  "name": "Youngyang — 風 / OFF THE HOOK · Miranda 报纸风",
+  "generatedAt": "2026-12-27T19:59:12.000Z",
+  "browser": "Microsoft Edge 159.0.4402.78 (headless, CDP)",
+  "url": "http://127.0.0.1:4173/",
+  "summary": {
+    "passed": true,
+    "viewports": 12,
+    "sectionsPerViewport": 5,
+    "viewportChecks": 12,
+    "viewportIssues": 0,
+    "chars": 536,
+    "charsWrapped": 536,
+    "textOverflowChars": 0,
+    "keyBlockOverlaps": 0,
+    "revealBlocks": 15,
+    "windPaths": 8,
+    "errors": []
+  },
+  "checks": {
+    "viewportSweep": true,
+    "noHorizontalOverflow": true,
+    "noTextClipped": true,
+    "noKeyBlockOverlaps": true,
+    "copyExact": true,
+    "headingOrder": true,
+    "fontsLoaded": true,
+    "fontSubsetComplete": true,
+    "charWrapping": true,
+    "inkHoverAllSeasons": true,
+    "inkHoverGathersAfterLeave": true,
+    "inkHoverSwitch": true,
+    "linksStillClickable": true,
+    "touchTapScatter": true,
+    "videoAutoplayInView": true,
+    "videoPauseOutOfView": true,
+    "videoToggleWorks": true,
+    "scrollRevealsAll": true,
+    "reducedMotion": true,
+    "nativeScroll": true,
+    "noRuntimeErrors": true
+  },
+  "fontsCheck": {
+    "status": "loaded",
+    "faces": 7,
+    "checks": [
+      "400 20px \"Bodoni Moda\"",
+      "italic 400 20px \"Bodoni Moda\"",
+      "400 20px \"Source Serif 4\"",
+      "italic 400 20px \"Source Serif 4\"",
+      "600 20px \"Noto Serif SC\"",
+      "900 20px \"Noto Serif SC\"",
+      "400 20px \"IBM Plex Mono\"",
+      "500 20px \"IBM Plex Mono\""
+    ],
+    "allTrue": true
+  },
+  "design": {
+    "palette": {
+      "parchment": "#e2dedb",
+      "boneCream": "#cdc6be",
+      "inkBlack": "#1d1d1b",
+      "charcoal": "#69645f",
+      "pureBlack": "#000000",
+      "emberOrange": "#c03f13"
+    },
+    "fonts": {
+      "display": "Bodoni Moda (Canopee substitute)",
+      "body": "Source Serif 4 (Editorial New substitute)",
+      "chinese": "Noto Serif SC variable 200–900 (text subset)",
+      "labels": "IBM Plex Mono 400/500"
+    },
+    "layout": "continuous vertical broadsheet; no scroll-snap; no camera world",
+    "windmarks": {
+      "spring": "solid ink 7%",
+      "summer": "parchment 10% reversed on ink band",
+      "autumn": "diagonal hatch clipped to text",
+      "winter": "1.5px outline"
+    }
+  },
+  "viewports": {
+    "1920x1080": {
+      "pass": true,
+      "vw": 1920,
+      "vh": 1080,
+      "clientWidth": 1910,
+      "clientHeight": 1080,
+      "scrollWidth": 1910,
+      "scrollHeight": 4938,
+      "chars": 536,
+      "overflowChars": [],
+      "keyBlockOverlaps": {
+        "heroYoungPortrait": 0,
+        "heroYangPortrait": 0,
+        "heroWords": 0,
+        "springTitleRail": 0,
+        "summerMotionSide": 0,
+        "winterTitleSeal": 0,
+        "leadbandGlyphSide": 0,
+        "topbarBrandKind": 0
+      },
+      "maxKeyBlockOverlap": 0,
+      "topbarHeight": 54,
+      "sections": {
+        "cover": {
+          "top": 54,
+          "h": 760
+        },
+        "spring": {
+          "top": 1136,
+          "h": 637
+        },
+        "summer": {
+          "top": 1774,
+          "h": 1268
+        },
+        "autumn": {
+          "top": 3041,
+          "h": 930
+        },
+        "winter": {
+          "top": 3971,
+          "h": 877
+        }
+      },
+      "headings": [
+        {
+          "id": "cover-name",
+          "text": "Youngyang",
+          "w": 1312
+        },
+        {
+          "id": "spring-title",
+          "text": "23岁，在中国中部一个观念落后的乡村长大",
+          "w": 1043
+        },
+        {
+          "id": "summer-title",
+          "text": "我的朋友都是Gay佬",
+          "w": 1782
+        },
+        {
+          "id": "autumn-title",
+          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
+          "w": 1312
+        },
+        {
+          "id": "winter-title",
+          "text": "GitHub/X/WeChat",
+          "w": 1040
+        }
+      ],
+      "errors": []
+    },
+    "1440x900": {
+      "pass": true,
+      "vw": 1440,
+      "vh": 900,
+      "clientWidth": 1430,
+      "clientHeight": 900,
+      "scrollWidth": 1430,
+      "scrollHeight": 4801,
+      "chars": 536,
+      "overflowChars": [],
+      "keyBlockOverlaps": {
+        "heroYoungPortrait": 0,
+        "heroYangPortrait": 0,
+        "heroWords": 0,
+        "springTitleRail": 0,
+        "summerMotionSide": 0,
+        "winterTitleSeal": 0,
+        "leadbandGlyphSide": 0,
+        "topbarBrandKind": 0
+      },
+      "maxKeyBlockOverlap": 0,
+      "topbarHeight": 54,
+      "sections": {
+        "cover": {
+          "top": 54,
+          "h": 750
+        },
+        "spring": {
+          "top": 1126,
+          "h": 623
+        },
+        "summer": {
+          "top": 1749,
+          "h": 1216
+        },
+        "autumn": {
+          "top": 2966,
+          "h": 914
+        },
+        "winter": {
+          "top": 3879,
+          "h": 833
+        }
+      },
+      "headings": [
+        {
+          "id": "cover-name",
+          "text": "Youngyang",
+          "w": 1302
+        },
+        {
+          "id": "spring-title",
+          "text": "23岁，在中国中部一个观念落后的乡村长大",
+          "w": 1037
+        },
+        {
+          "id": "summer-title",
+          "text": "我的朋友都是Gay佬",
+          "w": 1302
+        },
+        {
+          "id": "autumn-title",
+          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
+          "w": 1302
+        },
+        {
+          "id": "winter-title",
+          "text": "GitHub/X/WeChat",
+          "w": 1040
+        }
+      ],
+      "errors": []
+    },
+    "1366x768": {
+      "pass": true,
+      "vw": 1366,
+      "vh": 768,
+      "clientWidth": 1356,
+      "clientHeight": 768,
+      "scrollWidth": 1356,
+      "scrollHeight": 4491,
+      "chars": 536,
+      "overflowChars": [],
+      "keyBlockOverlaps": {
+        "heroYoungPortrait": 0,
+        "heroYangPortrait": 0,
+        "heroWords": 0,
+        "springTitleRail": 0,
+        "summerMotionSide": 0,
+        "winterTitleSeal": 0,
+        "leadbandGlyphSide": 0,
+        "topbarBrandKind": 0
+      },
+      "maxKeyBlockOverlap": 0,
+      "topbarHeight": 54,
+      "sections": {
+        "cover": {
+          "top": 54,
+          "h": 618
+        },
+        "spring": {
+          "top": 980,
+          "h": 593
+        },
+        "summer": {
+          "top": 1573,
+          "h": 1158
+        },
+        "autumn": {
+          "top": 2731,
+          "h": 874
+        },
+        "winter": {
+          "top": 3605,
+          "h": 797
+        }
+      },
+      "headings": [
+        {
+          "id": "cover-name",
+          "text": "Youngyang",
+          "w": 1234
+        },
+        {
+          "id": "spring-title",
+          "text": "23岁，在中国中部一个观念落后的乡村长大",
+          "w": 983
+        },
+        {
+          "id": "summer-title",
+          "text": "我的朋友都是Gay佬",
+          "w": 1234
+        },
+        {
+          "id": "autumn-title",
+          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
+          "w": 1234
+        },
+        {
+          "id": "winter-title",
+          "text": "GitHub/X/WeChat",
+          "w": 1006
+        }
+      ],
+      "errors": []
+    },
+    "1280x720": {
+      "pass": true,
+      "vw": 1280,
+      "vh": 720,
+      "clientWidth": 1270,
+      "clientHeight": 720,
+      "scrollWidth": 1270,
+      "scrollHeight": 4226,
+      "chars": 536,
+      "overflowChars": [],
+      "keyBlockOverlaps": {
+        "heroYoungPortrait": 0,
+        "heroYangPortrait": 0,
+        "heroWords": 0,
+        "springTitleRail": 0,
+        "summerMotionSide": 0,
+        "winterTitleSeal": 0,
+        "leadbandGlyphSide": 0,
+        "topbarBrandKind": 0
+      },
+      "maxKeyBlockOverlap": 0,
+      "topbarHeight": 54,
+      "sections": {
+        "cover": {
+          "top": 54,
+          "h": 570
+        },
+        "spring": {
+          "top": 913,
+          "h": 557
+        },
+        "summer": {
+          "top": 1470,
+          "h": 1088
+        },
+        "autumn": {
+          "top": 2558,
+          "h": 828
+        },
+        "winter": {
+          "top": 3387,
+          "h": 750
+        }
+      },
+      "headings": [
+        {
+          "id": "cover-name",
+          "text": "Youngyang",
+          "w": 1155
+        },
+        {
+          "id": "spring-title",
+          "text": "23岁，在中国中部一个观念落后的乡村长大",
+          "w": 920
+        },
+        {
+          "id": "summer-title",
+          "text": "我的朋友都是Gay佬",
+          "w": 1155
+        },
+        {
+          "id": "autumn-title",
+          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
+          "w": 1155
+        },
+        {
+          "id": "winter-title",
+          "text": "GitHub/X/WeChat",
+          "w": 939
+        }
+      ],
+      "errors": []
+    },
+    "1024x768": {
+      "pass": true,
+      "vw": 1024,
+      "vh": 768,
+      "clientWidth": 1014,
+      "clientHeight": 768,
+      "scrollWidth": 1014,
+      "scrollHeight": 3645,
+      "chars": 536,
+      "overflowChars": [],
+      "keyBlockOverlaps": {
+        "heroYoungPortrait": 0,
+        "heroYangPortrait": 0,
+        "heroWords": 0,
+        "springTitleRail": 0,
+        "summerMotionSide": 0,
+        "winterTitleSeal": 0,
+        "leadbandGlyphSide": 0,
+        "topbarBrandKind": 0
+      },
+      "maxKeyBlockOverlap": 0,
+      "topbarHeight": 54,
+      "sections": {
+        "cover": {
+          "top": 54,
+          "h": 618
+        },
+        "spring": {
+          "top": 903,
+          "h": 459
+        },
+        "summer": {
+          "top": 1362,
+          "h": 884
+        },
+        "autumn": {
+          "top": 2246,
+          "h": 695
+        },
+        "winter": {
+          "top": 2941,
+          "h": 615
+        }
+      },
+      "headings": [
+        {
+          "id": "cover-name",
+          "text": "Youngyang",
+          "w": 920
+        },
+        {
+          "id": "spring-title",
+          "text": "23岁，在中国中部一个观念落后的乡村长大",
+          "w": 719
+        },
+        {
+          "id": "summer-title",
+          "text": "我的朋友都是Gay佬",
+          "w": 920
+        },
+        {
+          "id": "autumn-title",
+          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
+          "w": 920
+        },
+        {
+          "id": "winter-title",
+          "text": "GitHub/X/WeChat",
+          "w": 746
+        }
+      ],
+      "errors": []
+    },
+    "844x390": {
+      "pass": true,
+      "vw": 844,
+      "vh": 390,
+      "clientWidth": 834,
+      "clientHeight": 390,
+      "scrollWidth": 834,
+      "scrollHeight": 3497,
+      "chars": 536,
+      "overflowChars": [],
+      "keyBlockOverlaps": {
+        "heroYoungPortrait": 0,
+        "heroYangPortrait": 0,
+        "heroWords": 0,
+        "springTitleRail": 0,
+        "summerMotionSide": 0,
+        "winterTitleSeal": 0,
+        "leadbandGlyphSide": 0,
+        "topbarBrandKind": 0
+      },
+      "maxKeyBlockOverlap": 0,
+      "topbarHeight": 54,
+      "sections": {
+        "cover": {
+          "top": 54,
+          "h": 557
+        },
+        "spring": {
+          "top": 801,
+          "h": 415
+        },
+        "summer": {
+          "top": 1216,
+          "h": 1046
+        },
+        "autumn": {
+          "top": 2263,
+          "h": 602
+        },
+        "winter": {
+          "top": 2865,
+          "h": 528
+        }
+      },
+      "headings": [
+        {
+          "id": "cover-name",
+          "text": "Youngyang",
+          "w": 755
+        },
+        {
+          "id": "spring-title",
+          "text": "23岁，在中国中部一个观念落后的乡村长大",
+          "w": 537
+        },
+        {
+          "id": "summer-title",
+          "text": "我的朋友都是Gay佬",
+          "w": 755
+        },
+        {
+          "id": "autumn-title",
+          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
+          "w": 755
+        },
+        {
+          "id": "winter-title",
+          "text": "GitHub/X/WeChat",
+          "w": 589
+        }
+      ],
+      "errors": []
+    },
+    "740x360": {
+      "pass": true,
+      "vw": 740,
+      "vh": 360,
+      "clientWidth": 730,
+      "clientHeight": 360,
+      "scrollWidth": 730,
+      "scrollHeight": 4018,
+      "chars": 536,
+      "overflowChars": [],
+      "keyBlockOverlaps": {
+        "heroYoungPortrait": 0,
+        "heroYangPortrait": 0,
+        "heroWords": 0,
+        "springTitleRail": 0,
+        "summerMotionSide": 0,
+        "winterTitleSeal": 0,
+        "leadbandGlyphSide": 0,
+        "topbarBrandKind": 0
+      },
+      "maxKeyBlockOverlap": 0,
+      "topbarHeight": 47,
+      "sections": {
+        "cover": {
+          "top": 47,
+          "h": 333
+        },
+        "spring": {
+          "top": 552,
+          "h": 543
+        },
+        "summer": {
+          "top": 1095,
+          "h": 1065
+        },
+        "autumn": {
+          "top": 2160,
+          "h": 750
+        },
+        "winter": {
+          "top": 2909,
+          "h": 958
+        }
+      },
+      "headings": [
+        {
+          "id": "cover-name",
+          "text": "Youngyang",
+          "w": 684
+        },
+        {
+          "id": "spring-title",
+          "text": "23岁，在中国中部一个观念落后的乡村长大",
+          "w": 684
+        },
+        {
+          "id": "summer-title",
+          "text": "我的朋友都是Gay佬",
+          "w": 684
+        },
+        {
+          "id": "autumn-title",
+          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
+          "w": 684
+        },
+        {
+          "id": "winter-title",
+          "text": "GitHub/X/WeChat",
+          "w": 684
+        }
+      ],
+      "errors": []
+    },
+    "768x1024": {
+      "pass": true,
+      "vw": 768,
+      "vh": 1024,
+      "clientWidth": 758,
+      "clientHeight": 1024,
+      "scrollWidth": 758,
+      "scrollHeight": 3553,
+      "chars": 536,
+      "overflowChars": [],
+      "keyBlockOverlaps": {
+        "heroYoungPortrait": 0,
+        "heroYangPortrait": 0,
+        "heroWords": 0,
+        "springTitleRail": 0,
+        "summerMotionSide": 0,
+        "winterTitleSeal": 0,
+        "leadbandGlyphSide": 0,
+        "topbarBrandKind": 0
+      },
+      "maxKeyBlockOverlap": 0,
+      "topbarHeight": 54,
+      "sections": {
+        "cover": {
+          "top": 54,
+          "h": 760
+        },
+        "spring": {
+          "top": 987,
+          "h": 402
+        },
+        "summer": {
+          "top": 1389,
+          "h": 984
+        },
+        "autumn": {
+          "top": 2374,
+          "h": 566
+        },
+        "winter": {
+          "top": 2940,
+          "h": 509
+        }
+      },
+      "headings": [
+        {
+          "id": "cover-name",
+          "text": "Youngyang",
+          "w": 685
+        },
+        {
+          "id": "spring-title",
+          "text": "23岁，在中国中部一个观念落后的乡村长大",
+          "w": 467
+        },
+        {
+          "id": "summer-title",
+          "text": "我的朋友都是Gay佬",
+          "w": 685
+        },
+        {
+          "id": "autumn-title",
+          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
+          "w": 685
+        },
+        {
+          "id": "winter-title",
+          "text": "GitHub/X/WeChat",
+          "w": 522
+        }
+      ],
+      "errors": []
+    },
+    "430x932": {
+      "pass": true,
+      "vw": 430,
+      "vh": 932,
+      "clientWidth": 420,
+      "clientHeight": 932,
+      "scrollWidth": 420,
+      "scrollHeight": 4135,
+      "chars": 536,
+      "overflowChars": [],
+      "keyBlockOverlaps": {
+        "heroYoungPortrait": 0,
+        "heroYangPortrait": 0,
+        "heroWords": 0,
+        "springTitleRail": 0,
+        "summerMotionSide": 0,
+        "winterTitleSeal": 0,
+        "leadbandGlyphSide": 0,
+        "topbarBrandKind": 0
+      },
+      "maxKeyBlockOverlap": 0,
+      "topbarHeight": 47,
+      "sections": {
+        "cover": {
+          "top": 47,
+          "h": 636
+        },
+        "spring": {
+          "top": 793,
+          "h": 639
+        },
+        "summer": {
+          "top": 1431,
+          "h": 809
+        },
+        "autumn": {
+          "top": 2241,
+          "h": 884
+        },
+        "winter": {
+          "top": 3124,
+          "h": 860
+        }
+      },
+      "headings": [
+        {
+          "id": "cover-name",
+          "text": "Youngyang",
+          "w": 374
+        },
+        {
+          "id": "spring-title",
+          "text": "23岁，在中国中部一个观念落后的乡村长大",
+          "w": 374
+        },
+        {
+          "id": "summer-title",
+          "text": "我的朋友都是Gay佬",
+          "w": 374
+        },
+        {
+          "id": "autumn-title",
+          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
+          "w": 374
+        },
+        {
+          "id": "winter-title",
+          "text": "GitHub/X/WeChat",
+          "w": 374
+        }
+      ],
+      "errors": []
+    },
+    "390x844": {
+      "pass": true,
+      "vw": 390,
+      "vh": 844,
+      "clientWidth": 380,
+      "clientHeight": 844,
+      "scrollWidth": 380,
+      "scrollHeight": 3982,
+      "chars": 536,
+      "overflowChars": [],
+      "keyBlockOverlaps": {
+        "heroYoungPortrait": 0,
+        "heroYangPortrait": 0,
+        "heroWords": 0,
+        "springTitleRail": 0,
+        "summerMotionSide": 0,
+        "winterTitleSeal": 0,
+        "leadbandGlyphSide": 0,
+        "topbarBrandKind": 0
+      },
+      "maxKeyBlockOverlap": 0,
+      "topbarHeight": 47,
+      "sections": {
+        "cover": {
+          "top": 47,
+          "h": 600
+        },
+        "spring": {
+          "top": 757,
+          "h": 615
+        },
+        "summer": {
+          "top": 1371,
+          "h": 775
+        },
+        "autumn": {
+          "top": 2146,
+          "h": 834
+        },
+        "winter": {
+          "top": 2981,
+          "h": 831
+        }
+      },
+      "headings": [
+        {
+          "id": "cover-name",
+          "text": "Youngyang",
+          "w": 334
+        },
+        {
+          "id": "spring-title",
+          "text": "23岁，在中国中部一个观念落后的乡村长大",
+          "w": 334
+        },
+        {
+          "id": "summer-title",
+          "text": "我的朋友都是Gay佬",
+          "w": 334
+        },
+        {
+          "id": "autumn-title",
+          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
+          "w": 334
+        },
+        {
+          "id": "winter-title",
+          "text": "GitHub/X/WeChat",
+          "w": 334
+        }
+      ],
+      "errors": []
+    },
+    "375x667": {
+      "pass": true,
+      "vw": 375,
+      "vh": 667,
+      "clientWidth": 365,
+      "clientHeight": 667,
+      "scrollWidth": 365,
+      "scrollHeight": 3820,
+      "chars": 536,
+      "overflowChars": [],
+      "keyBlockOverlaps": {
+        "heroYoungPortrait": 0,
+        "heroYangPortrait": 0,
+        "heroWords": 0,
+        "springTitleRail": 0,
+        "summerMotionSide": 0,
+        "winterTitleSeal": 0,
+        "leadbandGlyphSide": 0,
+        "topbarBrandKind": 0
+      },
+      "maxKeyBlockOverlap": 0,
+      "topbarHeight": 47,
+      "sections": {
+        "cover": {
+          "top": 47,
+          "h": 494
+        },
+        "spring": {
+          "top": 650,
+          "h": 603
+        },
+        "summer": {
+          "top": 1253,
+          "h": 762
+        },
+        "autumn": {
+          "top": 2015,
+          "h": 816
+        },
+        "winter": {
+          "top": 2831,
+          "h": 821
+        }
+      },
+      "headings": [
+        {
+          "id": "cover-name",
+          "text": "Youngyang",
+          "w": 319
+        },
+        {
+          "id": "spring-title",
+          "text": "23岁，在中国中部一个观念落后的乡村长大",
+          "w": 319
+        },
+        {
+          "id": "summer-title",
+          "text": "我的朋友都是Gay佬",
+          "w": 319
+        },
+        {
+          "id": "autumn-title",
+          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
+          "w": 319
+        },
+        {
+          "id": "winter-title",
+          "text": "GitHub/X/WeChat",
+          "w": 319
+        }
+      ],
+      "errors": []
+    },
+    "320x568": {
+      "pass": true,
+      "vw": 320,
+      "vh": 568,
+      "clientWidth": 310,
+      "clientHeight": 568,
+      "scrollWidth": 310,
+      "scrollHeight": 3628,
+      "chars": 536,
+      "overflowChars": [],
+      "keyBlockOverlaps": {
+        "heroYoungPortrait": 0,
+        "heroYangPortrait": 0,
+        "heroWords": 0,
+        "springTitleRail": 0,
+        "summerMotionSide": 0,
+        "winterTitleSeal": 0,
+        "leadbandGlyphSide": 0,
+        "topbarBrandKind": 0
+      },
+      "maxKeyBlockOverlap": 0,
+      "topbarHeight": 47,
+      "sections": {
+        "cover": {
+          "top": 47,
+          "h": 434
+        },
+        "spring": {
+          "top": 591,
+          "h": 573
+        },
+        "summer": {
+          "top": 1163,
+          "h": 722
+        },
+        "autumn": {
+          "top": 1886,
+          "h": 755
+        },
+        "winter": {
+          "top": 2641,
+          "h": 787
+        }
+      },
+      "headings": [
+        {
+          "id": "cover-name",
+          "text": "Youngyang",
+          "w": 264
+        },
+        {
+          "id": "spring-title",
+          "text": "23岁，在中国中部一个观念落后的乡村长大",
+          "w": 264
+        },
+        {
+          "id": "summer-title",
+          "text": "我的朋友都是Gay佬",
+          "w": 264
+        },
+        {
+          "id": "autumn-title",
+          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
+          "w": 264
+        },
+        {
+          "id": "winter-title",
+          "text": "GitHub/X/WeChat",
+          "w": 264
+        }
+      ],
+      "errors": []
+    }
+  },
+  "interaction": {
+    "inkHover": {
+      "samples": [
+        {
+          "scene": "cover",
+          "char": "o",
+          "index": 21,
+          "u": 1,
+          "target": 1,
+          "hiddenCount": 1,
+          "afterLeaveHovered": null,
+          "afterLeaveHidden": 0
+        },
+        {
+          "scene": "spring",
+          "char": "在",
+          "index": 110,
+          "u": 1,
+          "target": 1,
+          "hiddenCount": 1,
+          "afterLeaveHovered": null,
+          "afterLeaveHidden": 0
+        },
+        {
+          "scene": "summer",
+          "char": "我",
+          "index": 188,
+          "u": 1,
+          "target": 1,
+          "hiddenCount": 1,
+          "afterLeaveHovered": null,
+          "afterLeaveHidden": 0
+        },
+        {
+          "scene": "autumn",
+          "char": "3",
+          "index": 322,
+          "u": 1,
+          "target": 1,
+          "hiddenCount": 1,
+          "afterLeaveHovered": null,
+          "afterLeaveHidden": 0
+        },
+        {
+          "scene": "winter",
+          "char": "G",
+          "index": 459,
+          "u": 1,
+          "target": 1,
+          "hiddenCount": 1,
+          "afterLeaveHovered": null,
+          "afterLeaveHidden": 0
+        }
+      ],
+      "switch": {
+        "from": "在",
+        "fromIndex": 110,
+        "to": "观",
+        "toIndex": 117,
+        "midStateCount": 2,
+        "midStates": [
+          {
+            "text": "在",
+            "u": 0.571,
+            "target": 0
+          },
+          {
+            "text": "观",
+            "u": 0.556,
+            "target": 1
+          }
+        ],
+        "settledStateCount": 1,
+        "settledText": "观"
+      },
+      "leave": {
+        "hovered": null,
+        "states": 0,
+        "opacityStains": 0
+      },
+      "maxScatterPoints": null
+    },
+    "links": {
+      "scene": "winter",
+      "hoverChar": "G",
+      "index": 459,
+      "elementUnderPointer": "SPAN.ch",
+      "anchor": "https://github.com/Mint-tea04111",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "clickObserved": true
+    },
+    "video": {
+      "duration": 23.533333,
+      "readyState": 4,
+      "inView": {
+        "paused": false,
+        "inView": true,
+        "toggle": "暂停动态图版",
+        "currentTimeAfter700ms": 1.9438
+      },
+      "outOfView": {
+        "paused": true,
+        "inView": false,
+        "toggle": "播放动态图版"
+      },
+      "toggle1": {
+        "paused": true,
+        "userPaused": true,
+        "toggle": "播放动态图版",
+        "ariaPressed": "false"
+      },
+      "toggle2": {
+        "paused": false,
+        "userPaused": false,
+        "toggle": "暂停动态图版",
+        "ariaPressed": "true"
+      },
+      "toggleChars": 6
+    },
+    "reveals": {
+      "blocks": 15,
+      "afterScrollThrough": 15,
+      "allShown": true,
+      "scrollStep": 620,
+      "scrollEnd": 3905
+    },
+    "reducedMotion": {
+      "emulated": true,
+      "reducedMotion": true,
+      "revealBlocks": 0,
+      "revealActive": false,
+      "videoPausedAfterSummer": true,
+      "inkHoverStates": 0,
+      "errors": []
+    },
+    "touchTap": {
+      "scene": "spring",
+      "char": "在",
+      "index": 110,
+      "uAtRead": 1,
+      "afterTimer": {
+        "hovered": null,
+        "target": 0,
+        "u": 0.571
+      },
+      "afterAutoGather": {
+        "states": 0,
+        "hidden": 0
+      },
+      "touchScroll": {
+        "from": 368,
+        "to": 623
+      }
+    },
+    "naturalScroll": {
+      "wheelFrom": 50,
+      "afterFirstWheel": 290,
+      "afterSecondWheel": 530,
+      "snaps": false
+    },
+    "resize": {
+      "viewports": 12,
+      "errors": 0
+    }
+  },
+  "screenshots": [
+    "qa/screens/desktop-1440-autumn.png",
+    "qa/screens/desktop-1440-cover.png",
+    "qa/screens/desktop-1440-full.png",
+    "qa/screens/desktop-1440-hover.png",
+    "qa/screens/desktop-1440-spring.png",
+    "qa/screens/desktop-1440-summer.png",
+    "qa/screens/desktop-1440-winter.png",
+    "qa/screens/mobile-390-autumn.png",
+    "qa/screens/mobile-390-cover.png",
+    "qa/screens/mobile-390-spring.png",
+    "qa/screens/mobile-390-summer.png",
+    "qa/screens/mobile-390-winter.png"
+  ]
+}

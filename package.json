@@ -1,0 +1,12 @@
+{
+  "name": "feng-youngyang",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Youngyang — 風 / OFF THE HOOK · 暖米色羊皮纸与油墨的 Miranda 报纸风四季小报",
+  "scripts": {
+    "start": "node server.mjs",
+    "start:open": "node server.mjs --open",
+    "check": "node qa/check.mjs"
+  }
+}

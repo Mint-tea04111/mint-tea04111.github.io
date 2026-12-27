@@ -1,5 +1,7 @@
 # Youngyang — 風 / OFF THE HOOK
 
+**线上主页：<https://mint-tea04111.github.io/> · 源码：<https://github.com/Mint-tea04111/mint-tea04111.github.io>**
+
 > **v5 · Miranda 报纸风个人小报** — 暖米色羊皮纸、近黑油墨、一点 Ember Orange 朱砂。
 > 四季不再是被推着走的“五个落点”，而是一份能自然往下读的长页小报。
 

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#e2dedb">
+  <title>Youngyang — 風 / OFF THE HOOK</title>
+  <meta name="description" content="Youngyang 的个人小报。暖纸、油墨、一点朱砂，四季的风。">
+  <meta property="og:title" content="Youngyang — 風 / OFF THE HOOK">
+  <meta property="og:description" content="A personal broadsheet. Four seasons, one wind.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="./assets/youngyang-720.webp" imagesrcset="./assets/youngyang-720.webp 720w, ./assets/youngyang.webp 1086w" imagesizes="(max-width: 700px) 86vw, 28vw">
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/bodoni-moda-var.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/source-serif-4-var.woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script>
+    document.documentElement.classList.remove("no-js");
+    document.documentElement.classList.add("js");
+    window.__fengErrors = [];
+    window.addEventListener("error", function (e) { window.__fengErrors.push(e.message || (e.target && (e.target.src || e.target.href)) || "resource error"); }, true);
+    window.addEventListener("unhandledrejection", function (e) { window.__fengErrors.push(String(e.reason)); });
+  </script>
+</head>
+<body id="top">
+  <svg class="windfield" id="windfield" aria-hidden="true"></svg>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <span class="topbar__loc">中国中部</span>
+    <a class="brand" href="#top" aria-label="風 / OFF THE HOOK — 回到卷首">
+      <span class="brand__wind" aria-hidden="true">風</span>
+      <span class="brand__hook" aria-hidden="true">OFF THE HOOK</span>
+    </a>
+    <span class="topbar__kind">A PERSONAL BROADSHEET</span>
+  </header>
+
+  <main id="paper">
+    <!-- FRONT PAGE -->
+    <section class="hero" id="cover" aria-labelledby="cover-name">
+      <div class="hero__folio">
+        <span>THE FOUR WINDS</span>
+        <span>一个人的四季小报</span>
+      </div>
+      <h1 class="hero__stage" id="cover-name" aria-label="Youngyang">
+        <span class="hero__word hero__word--young" aria-hidden="true">Young</span>
+        <span class="hero__portrait" aria-hidden="true">
+          <img id="portrait" src="./assets/youngyang-720.webp" srcset="./assets/youngyang-720.webp 720w, ./assets/youngyang.webp 1086w" sizes="(max-width: 700px) 86vw, 28vw" width="1086" height="1448" alt="" draggable="false">
+        </span>
+        <span class="hero__word hero__word--yang" aria-hidden="true">yang</span>
+      </h1>
+      <div class="hero__deck">
+        <p class="hero__line">Four seasons, one wind.</p>
+        <span class="hero__star" aria-hidden="true">✳</span>
+        <p class="hero__line hero__line--zh">四季，一个人。</p>
+      </div>
+    </section>
+
+    <!-- FULL-WIDTH INK DISPLAY BANNER -->
+    <section class="leadband" aria-hidden="true">
+      <div class="leadband__glyph">風</div>
+      <div class="leadband__side">
+        <span class="leadband__edition">四季刊</span>
+        <span class="leadband__sub">SPRING · SUMMER · AUTUMN · WINTER</span>
+        <span class="leadband__star">✳</span>
+      </div>
+    </section>
+
+    <!-- SPRING · AGE 23 / ORIGIN -->
+    <article class="story story--spring wrap" id="spring" aria-labelledby="spring-title">
+      <header class="story__head">
+        <span class="season-mark"><span class="season-mark__char">春</span><span class="season-mark__en">SPRING</span></span>
+        <span class="story__rule"></span>
+        <span class="story__kicker">AGE / ORIGIN</span>
+      </header>
+      <span class="windmark windmark--spring" aria-hidden="true">風</span>
+      <div class="spring__main">
+        <h2 class="spring__title" id="spring-title" aria-label="23岁，在中国中部一个观念落后的乡村长大">
+          <span class="spring__drop" aria-hidden="true">23</span><span class="spring__rest" aria-hidden="true">岁，在中国中部<br>一个观念落后的<br>乡村长大</span>
+        </h2>
+        <aside class="spring__rail" aria-hidden="true">
+          <p class="rail__label">A PLACE NAMED</p>
+          <p class="rail__big">中国<br>中部</p>
+          <p class="rail__small">观念落后的乡村</p>
+          <span class="rail__star">✳</span>
+        </aside>
+      </div>
+      <div class="story__foot">
+        <span class="story__note">FIELD NOTE · 田野笔记</span>
+        <span class="story__note story__note--right">春 / SPRING</span>
+      </div>
+    </article>
+
+    <!-- SUMMER · FRIENDS + THE MOVING PLATE -->
+    <article class="story story--summer" id="summer" aria-labelledby="summer-title">
+      <div class="wrap">
+        <header class="story__head">
+          <span class="season-mark"><span class="season-mark__char">夏</span><span class="season-mark__en">SUMMER</span></span>
+          <span class="story__rule"></span>
+          <span class="story__kicker">FRIENDS / 朋友</span>
+        </header>
+      </div>
+      <div class="summer__band">
+        <span class="windmark windmark--summer" aria-hidden="true">風</span>
+        <h2 class="summer__title" id="summer-title" aria-label="我的朋友都是Gay佬">我的朋友<br><span class="summer__all">都是</span><em class="summer__gay" aria-hidden="true">Gay</em>佬</h2>
+        <span class="summer__star" aria-hidden="true">✳</span>
+      </div>
+      <div class="wrap">
+        <div class="summer__body">
+          <figure class="motion">
+            <div class="motion__frame">
+              <video id="nailong" width="1280" height="720" muted loop playsinline preload="metadata" poster="./assets/nailong-poster.jpg" aria-label="网络 meme 奶龙：一段 23 秒的无声动画" aria-describedby="motion-caption">
+                <source src="./assets/nailong.mp4" type="video/mp4">
+              </video>
+            </div>
+            <figcaption class="motion__caption" id="motion-caption">
+              <span class="motion__eyebrow">MOVING PLATE · 报内动态图版</span>
+              <span class="motion__name">奶龙</span>
+              <span class="motion__meta">NETWORK MEME · 23 SEC · SILENT</span>
+            </figcaption>
+          </figure>
+          <aside class="summer__side">
+            <p class="side__label">ALL MY FRIENDS ARE</p>
+            <p class="side__big">GAY.</p>
+            <p class="side__small">一段网络 meme，和本期一起被风吹来。</p>
+            <button class="text-button" id="video-toggle" type="button" aria-controls="nailong" aria-pressed="false">播放动态图版</button>
+          </aside>
+        </div>
+      </div>
+    </article>
+
+    <!-- AUTUMN · SLEEP / 30% -->
+    <article class="story story--autumn wrap" id="autumn" aria-labelledby="autumn-title">
+      <header class="story__head">
+        <span class="season-mark"><span class="season-mark__char">秋</span><span class="season-mark__en">AUTUMN</span></span>
+        <span class="story__rule"></span>
+        <span class="story__kicker">SLEEP / NIGHT</span>
+      </header>
+      <span class="windmark windmark--autumn" aria-hidden="true">風</span>
+      <h2 class="autumn__title" id="autumn-title" aria-label="连续三天都在23:30前睡着，是个30%的bitch种族主义者">
+        <span class="autumn__line autumn__line--a">
+          <span class="autumn__small">连续三天都在</span>
+          <span class="autumn__time">23:30</span>
+          <span class="autumn__small">前睡着，</span>
+        </span>
+        <span class="autumn__line autumn__line--b">
+          <span class="autumn__small">是个</span>
+          <span class="autumn__pct">30%</span>
+          <span class="autumn__small">的</span>
+          <span class="autumn__bitch"><em>bitch</em></span>
+          <span class="autumn__rest">种族主义者</span>
+        </span>
+      </h2>
+      <div class="nights" aria-hidden="true">
+        <div class="nights__label">THREE NIGHTS / 连续三夜</div>
+        <div class="nights__row"><span class="nights__idx">I</span><span class="nights__bar"></span><span class="nights__dot"></span></div>
+        <div class="nights__row"><span class="nights__idx">II</span><span class="nights__bar"></span><span class="nights__dot"></span></div>
+        <div class="nights__row"><span class="nights__idx">III</span><span class="nights__bar"></span><span class="nights__dot"></span></div>
+        <div class="nights__axis"><span>20:00</span><span>22:00</span><span>23:30</span></div>
+      </div>
+      <div class="story__foot">
+        <span class="story__note">A DAILY REPORT · 夜间观察</span>
+        <span class="story__note story__note--right">秋 / AUTUMN</span>
+      </div>
+    </article>
+
+    <!-- WINTER · ELSEWHERE -->
+    <article class="story story--winter wrap" id="winter" aria-labelledby="winter-title">
+      <header class="story__head">
+        <span class="season-mark"><span class="season-mark__char">冬</span><span class="season-mark__en">WINTER</span></span>
+        <span class="story__rule"></span>
+        <span class="story__kicker">ELSEWHERE / 别处</span>
+      </header>
+      <span class="windmark windmark--winter" aria-hidden="true">風</span>
+      <div class="winter__main">
+        <h2 class="winter__title" id="winter-title" aria-label="GitHub / X / WeChat">
+          <span>GitHub</span> <span class="winter__slash">/</span> <span>X</span> <span class="winter__slash">/</span> <span>WeChat</span>
+        </h2>
+        <div class="seal" aria-hidden="true">
+          <span class="seal__name">YOUNGYANG</span>
+          <svg class="seal__burst" viewBox="0 0 100 100" focusable="false">
+            <circle cx="50" cy="50" r="10" fill="currentColor"/>
+            <g stroke="currentColor" stroke-width="5" stroke-linecap="butt">
+              <path d="M50 13V35M50 65V87M13 50H35M65 50H87M24 24L39 39M61 61L76 76M76 24L61 39M39 61L24 76"/>
+            </g>
+          </svg>
+          <span class="seal__row">NAME&nbsp; YOUNGYANG</span>
+          <span class="seal__row">AGE&nbsp;&nbsp;&nbsp; 23</span>
+        </div>
+      </div>
+      <nav class="contacts" aria-label="个人媒体账号">
+        <a class="contact contact--github" href="https://github.com/Mint-tea04111" target="_blank" rel="noopener noreferrer" aria-label="GitHub：Mint-tea04111">
+          <span class="contact__name">GitHub</span>
+          <span class="contact__meta">Mint-tea04111</span>
+        </a>
+        <a class="contact contact--x" href="https://x.com/xioyng0312" target="_blank" rel="noopener noreferrer" aria-label="X：@xioyng0312">
+          <span class="contact__name">X</span>
+          <span class="contact__meta">@xioyng0312</span>
+        </a>
+        <a class="contact contact--wechat" href="https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzY4NzE4Mzc4NQ==#wechat_redirect" target="_blank" rel="noopener noreferrer" aria-label="WeChat：mp.weixin.qq.com">
+          <span class="contact__name">WeChat</span>
+          <span class="contact__meta">mp.weixin.qq.com</span>
+        </a>
+      </nav>
+      <div class="story__foot">
+        <span class="story__note">THE END, OR THE WIND</span>
+        <span class="story__note story__note--right">冬 / WINTER</span>
+      </div>
+    </article>
+  </main>
+
+  <footer class="sitefoot">
+    <div class="sitefoot__inner">
+      <span class="sitefoot__brand"><span class="brand__wind" aria-hidden="true">風</span><span class="brand__hook" aria-hidden="true">OFF THE HOOK</span></span>
+      <p>Four seasons, one wind.<br>一个人的四季小报。</p>
+      <p class="sitefoot__meta">Bodoni Moda · Source Serif 4 · Noto Serif SC<br><a href="#top">回到卷首</a></p>
+    </div>
+  </footer>
+
+  <canvas class="inkfx" id="inkfx" aria-hidden="true"></canvas>
+  <div class="sr-only" id="live" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

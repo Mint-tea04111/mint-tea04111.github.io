@@ -1,6 +1,6 @@
 "use strict";
 
-/* 風 / OFF THE HOOK — v5. Warm paper, ink, rules. No clocks, no decks. */
+/* 風 / OFF THE HOOK — v5.2. Warm paper, ink, one 風, a Beijing almanac. */
 
 const root = document.documentElement;
 const paper = document.getElementById("paper");
@@ -15,10 +15,15 @@ const S = {
   ready: false, reducedMotion: reduceQuery.matches, chars: [],
   hovered: null, inkStates: new Map(), inkLoopOn: false, inkRaf: 0, inkLast: 0, dpr: 1,
   touch: null, tapTimer: 0,
-  video: null, videoToggle: null, videoInView: false, userPaused: false,
+  videos: [],
   revealEls: [], revealIO: null,
+  intro: { active: false, done: false, skipped: false, leaving: false, startedAt: 0, doneAt: 0, holdTimer: 0, exitTimer: 0 },
+  almanac: { ready: false, timeZone: "Asia/Shanghai", utcOffset: "+08:00", dateKey: "", dateText: "", weekday: "", lunarText: "", clock: "", ticks: 0 },
+  almanacTimer: 0,
   metrics: { inkScatters: 0, maxScatter: 0 }
 };
+const INTRO_HOLD_MS = 1500;
+const INTRO_LEAVE_MS = 760;
 
 function clamp01(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
 function mix(a, b, t) { return a + (b - a) * t; }
@@ -34,6 +39,81 @@ function mulberry32(seed) {
 }
 
 /* -------------------------------------------------------------------------- */
+/*  BEIJING ALMANAC — a dateline, not a clock widget. Asia/Shanghai always.    */
+/* -------------------------------------------------------------------------- */
+const BEIJING_FMT = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
+const WEEKDAY_ZH = ["星期日", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六"];
+const almanacDom = { clock: document.getElementById("beijing-clock"), date: document.getElementById("beijing-date"), weekday: document.getElementById("beijing-weekday"), lunar: document.getElementById("lunar-date") };
+function beijingNow(now) {
+  const o = {};
+  for (const part of BEIJING_FMT.formatToParts(now || new Date())) if (part.type !== "literal") o[part.type] = part.value;
+  const y = Number(o.year), m = Number(o.month), d = Number(o.day);
+  const weekday = WEEKDAY_ZH[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+  return { y: y, m: m, d: d, hour: o.hour, minute: o.minute, second: o.second, dateKey: o.year + "-" + o.month + "-" + o.day, dateText: o.year + "." + o.month + "." + o.day, weekday: weekday, clock: o.hour + ":" + o.minute + ":" + o.second };
+}
+function lunarTextFor(y, m, d) {
+  if (!window.Solar || typeof window.Solar.fromYmd !== "function") return "农历历法未载入";
+  const lunar = window.Solar.fromYmd(y, m, d).getLunar();
+  return lunar.getYearInGanZhi() + "年 · " + lunar.getMonthInChinese() + "月" + lunar.getDayInChinese();
+}
+function setAlmanacText(el, value) { if (el && el.textContent !== value) el.textContent = value; }
+function updateAlmanac() {
+  const p = beijingNow(new Date());
+  const lunar = lunarTextFor(p.y, p.m, p.d);
+  setAlmanacText(almanacDom.clock, p.clock); if (almanacDom.clock) almanacDom.clock.setAttribute("datetime", p.clock);
+  setAlmanacText(almanacDom.date, p.dateText); if (almanacDom.date) almanacDom.date.setAttribute("datetime", p.dateKey);
+  setAlmanacText(almanacDom.weekday, p.weekday);
+  setAlmanacText(almanacDom.lunar, lunar);
+  S.almanac = { ready: true, timeZone: "Asia/Shanghai", utcOffset: "+08:00", dateKey: p.dateKey, dateText: p.dateText, weekday: p.weekday, lunarText: lunar, clock: p.clock, ticks: (S.almanac.ticks || 0) + 1 };
+}
+function initAlmanac() {
+  updateAlmanac();
+  const schedule = function () { updateAlmanac(); S.almanacTimer = window.setTimeout(schedule, 1000 - (Date.now() % 1000) + 14); };
+  S.almanacTimer = window.setTimeout(schedule, 1000 - (Date.now() % 1000) + 14);
+}
+
+/* -------------------------------------------------------------------------- */
+/*  THE FIRST PRINTING — an ink plate that lifts to the front page             */
+/* -------------------------------------------------------------------------- */
+function onIntroKey(e) { if (e.ctrlKey || e.metaKey || e.altKey) return; skipIntro(); }
+function onIntroPointer() { if (S.intro.active) skipIntro(); }
+function initIntro() {
+  S.intro.startedAt = Number.isFinite(window.__fengIntroStart) ? window.__fengIntroStart : performance.now();
+  if (!root.classList.contains("is-entering")) { S.intro.active = false; S.intro.done = true; S.intro.skipped = true; window.__fengIntroDone = true; return; }
+  S.intro.active = true; S.intro.done = false; S.intro.skipped = false; S.intro.leaving = false;
+  window.addEventListener("keydown", onIntroKey, true);
+  window.addEventListener("pointerdown", onIntroPointer, true);
+  window.setTimeout(function () { if (S.intro.active) finishIntro(); }, 6000);
+}
+function beginIntroLeave() {
+  if (!S.intro.active || S.intro.leaving) return;
+  S.intro.leaving = true;
+  root.classList.add("is-intro-leaving");
+  S.intro.exitTimer = window.setTimeout(finishIntro, INTRO_LEAVE_MS);
+}
+function finishIntro() {
+  if (!S.intro.active) return;
+  window.clearTimeout(S.intro.holdTimer); window.clearTimeout(S.intro.exitTimer);
+  root.classList.remove("is-entering", "is-intro-leaving");
+  root.classList.add("is-intro-done");
+  S.intro.active = false; S.intro.leaving = false; S.intro.done = true; S.intro.doneAt = performance.now();
+  window.__fengIntroDone = true;
+  window.removeEventListener("keydown", onIntroKey, true);
+  window.removeEventListener("pointerdown", onIntroPointer, true);
+  window.requestAnimationFrame(function () { resizeInkCanvas(); buildWindfield(); });
+}
+function skipIntro() {
+  if (!S.intro.active || S.intro.leaving) return false;
+  beginIntroLeave(); return true;
+}
+function armIntroExit() {
+  if (!S.intro.active || S.intro.leaving) return;
+  const wait = Math.max(0, INTRO_HOLD_MS - (performance.now() - S.intro.startedAt));
+  window.clearTimeout(S.intro.holdTimer);
+  S.intro.holdTimer = window.setTimeout(beginIntroLeave, wait);
+}
+
+/* -------------------------------------------------------------------------- */
 /*  EVERY VISIBLE CHARACTER BECOMES A .ch FOR THE INK-DUST RESPONSE            */
 /* -------------------------------------------------------------------------- */
 function wrapChars(scope) {
@@ -44,15 +124,32 @@ function wrapChars(scope) {
     if (!node.nodeValue) continue;
     const parent = node.parentElement;
     if (!parent) continue;
-    if (parent.closest("script,style,noscript,svg,video,canvas,.sr-only,.windmark")) continue;
+    if (parent.closest("script,style,noscript,svg,video,canvas,.sr-only,.windmark,.almanac")) continue;
     if (!node.nodeValue.trim()) continue;
     const frag = document.createDocumentFragment();
-    for (const ch of Array.from(node.nodeValue)) {
-      if (!ch.trim()) { frag.appendChild(document.createTextNode(ch)); continue; }
-      const sp = document.createElement("span");
-      sp.className = "ch";
-      sp.textContent = ch;
-      frag.appendChild(sp);
+    for (const token of node.nodeValue.match(/[^\s]+|\s+/g) || []) {
+      if (!token.trim()) { frag.appendChild(document.createTextNode(token)); continue; }
+      /* Group printable-ASCII runs as unbreakable words so the per-letter
+         .ch spans never split an English word across two lines. CJK stays
+         per-character: it is allowed to wrap at every character. */
+      if (/^[\x21-\x7e]+$/.test(token)) {
+        const word = document.createElement("span");
+        word.className = "word";
+        for (const ch of Array.from(token)) {
+          const sp = document.createElement("span");
+          sp.className = "ch";
+          sp.textContent = ch;
+          word.appendChild(sp);
+        }
+        frag.appendChild(word);
+      } else {
+        for (const ch of Array.from(token)) {
+          const sp = document.createElement("span");
+          sp.className = "ch";
+          sp.textContent = ch;
+          frag.appendChild(sp);
+        }
+      }
     }
     node.parentNode.replaceChild(frag, node);
   }
@@ -218,7 +315,8 @@ function smoothPath(points) {
 }
 function buildWindfield() {
   const vw = window.innerWidth;
-  const h = Math.max(document.documentElement.scrollHeight, document.body.scrollHeight);
+  const foot = document.querySelector(".sitefoot");
+  const h = Math.ceil(foot ? foot.getBoundingClientRect().bottom + window.scrollY : document.documentElement.scrollHeight);
   windfield.setAttribute("viewBox", "0 0 " + vw + " " + h);
   windfield.style.width = vw + "px"; windfield.style.height = h + "px";
   const rows = Math.max(4, Math.round(h / 700));
@@ -262,40 +360,25 @@ function initReveals() {
 }
 
 /* -------------------------------------------------------------------------- */
-/*  THE MOVING PLATE — 奶龙, a 23-second silent loop                            */
+/*  THE TWO FIGURES — both muted; play in view, pause out of view              */
 /* -------------------------------------------------------------------------- */
-function syncVideoButton() {
-  if (!S.video || !S.videoToggle) return;
-  const playing = !S.video.paused && !S.video.ended;
-  const label = playing ? "暂停动态图版" : "播放动态图版";
-  const chs = S.videoToggle.querySelectorAll(".ch");
-  if (chs.length === 6) { chs[0].textContent = label.charAt(0); chs[1].textContent = label.charAt(1); }
-  else S.videoToggle.textContent = label;
-  S.videoToggle.setAttribute("aria-pressed", playing ? "true" : "false");
-}
-function initVideo() {
-  S.video = document.getElementById("nailong");
-  S.videoToggle = document.getElementById("video-toggle");
-  if (!S.video || !S.videoToggle) return;
-  S.video.muted = true;
-  S.video.addEventListener("play", syncVideoButton);
-  S.video.addEventListener("pause", syncVideoButton);
-  S.video.addEventListener("ended", syncVideoButton);
-  S.video.addEventListener("loadedmetadata", syncVideoButton);
-  S.videoToggle.addEventListener("click", function () {
-    if (S.video.paused) { S.userPaused = false; S.video.play().catch(syncVideoButton); }
-    else { S.userPaused = true; S.video.pause(); }
+function initVideos() {
+  S.videos = [];
+  Array.from(document.querySelectorAll("video")).forEach(function (v) {
+    const entry = { id: v.id, video: v, inView: false };
+    v.muted = true;
+    if (!S.reducedMotion && "IntersectionObserver" in window) {
+      const vio = new IntersectionObserver(function (entries) {
+        const vis = entries.some(function (en) { return en.isIntersecting; });
+        entry.inView = vis;
+        if (S.reducedMotion) { v.pause(); return; }
+        if (vis) v.play().catch(function () {});
+        else if (!vis) v.pause();
+      }, { threshold: 0.32 });
+      vio.observe(v);
+    }
+    S.videos.push(entry);
   });
-  if (!S.reducedMotion && "IntersectionObserver" in window) {
-    const vio = new IntersectionObserver(function (entries) {
-      const vis = entries.some(function (en) { return en.isIntersecting; });
-      S.videoInView = vis;
-      if (vis && !S.userPaused) S.video.play().catch(function () {});
-      else if (!vis) S.video.pause();
-    }, { threshold: 0.32 });
-    vio.observe(S.video);
-  }
-  syncVideoButton();
 }
 
 /* -------------------------------------------------------------------------- */
@@ -308,17 +391,24 @@ function sectionInfo() {
     return { id: id, top: Math.round(r.top + window.scrollY), bottom: Math.round(r.bottom + window.scrollY), height: Math.round(r.height) };
   });
 }
+function videoState(en) {
+  const v = en.video;
+  return { id: v.id, paused: v.paused, muted: v.muted, currentTime: v.currentTime, readyState: v.readyState, duration: v.duration || 0, inView: en.inView };
+}
 function getState() {
-  const vid = S.video;
+  const vids = S.videos.map(videoState);
+  const introDoneAt = S.intro.doneAt || 0;
   return {
     ready: S.ready, reducedMotion: S.reducedMotion, scrollY: window.scrollY, viewport: { vw: window.innerWidth, vh: window.innerHeight, dpr: window.devicePixelRatio || 1 },
     doc: { w: document.documentElement.scrollWidth, h: document.documentElement.scrollHeight },
     sections: sectionInfo(), chars: S.chars.length, wrappedChars: paper.querySelectorAll(".ch").length, charsConnected: S.chars.filter(function (el) { return el.isConnected; }).length, charsDetached: S.chars.filter(function (el) { return !el.isConnected; }).map(function (el) { return el.textContent; }).join(""),
     hovered: S.hovered ? { index: Number(S.hovered.dataset.chIndex), text: S.hovered.textContent } : null,
     inkStates: Array.from(S.inkStates.values()).map(function (s) { return { text: s.el.textContent, index: Number(s.el.dataset.chIndex), u: Math.round(s.u * 1000) / 1000, target: s.target }; }),
-    video: vid ? { paused: vid.paused, currentTime: vid.currentTime, readyState: vid.readyState, duration: vid.duration || 0, inView: S.videoInView, userPaused: S.userPaused, toggle: S.videoToggle ? S.videoToggle.textContent : null } : null,
+    videos: vids, video: vids[0] || null,
     windPaths: windfield.querySelectorAll("path").length,
     reveals: { total: S.revealEls.length, shown: paper.querySelectorAll("[data-reveal].is-in").length, active: root.classList.contains("has-reveal") },
+    intro: { active: S.intro.active, done: S.intro.done, skipped: S.intro.skipped, leaving: S.intro.leaving, startedAt: Math.round(S.intro.startedAt), elapsedMs: S.intro.startedAt ? Math.round((S.intro.done && introDoneAt ? introDoneAt : performance.now()) - S.intro.startedAt) : 0, holdMs: INTRO_HOLD_MS, leaveMs: INTRO_LEAVE_MS, classes: root.className },
+    almanac: { ready: S.almanac.ready, timeZone: S.almanac.timeZone, utcOffset: S.almanac.utcOffset, dateKey: S.almanac.dateKey, dateText: S.almanac.dateText, weekday: S.almanac.weekday, lunarText: S.almanac.lunarText, clock: S.almanac.clock, ticks: S.almanac.ticks },
     fonts: { status: document.fonts.status, display: document.fonts.check("500 100px \"Bodoni Moda\""), serif: document.fonts.check("400 20px \"Source Serif 4\""), zh: document.fonts.check("600 20px \"Noto Serif SC\""), mono: document.fonts.check("400 12px \"IBM Plex Mono\"") },
     metrics: { inkScatters: S.metrics.inkScatters, maxScatter: S.metrics.maxScatter }, errors: (window.__fengErrors || []).slice()
   };
@@ -347,21 +437,30 @@ window.__feng = {
   snapTo: scrollToSection,
   next: function () { scrollToNext(1); },
   prev: function () { scrollToNext(-1); },
-  rebuildWind: buildWindfield
+  rebuildWind: buildWindfield,
+  skipIntro: skipIntro,
+  refreshAlmanac: updateAlmanac
 };
 
 /* -------------------------------------------------------------------------- */
 /*  BOOT                                                                      */
 /* -------------------------------------------------------------------------- */
 let windResizeTimer = 0;
+let windSettleTimer = 0;
 window.addEventListener("resize", function () {
   window.clearTimeout(windResizeTimer);
+  window.clearTimeout(windSettleTimer);
   windResizeTimer = window.setTimeout(function () { clearInkHover(); resizeInkCanvas(); buildWindfield(); }, 120);
+  windSettleTimer = window.setTimeout(buildWindfield, 460);
 }, { passive: true });
 
 reduceQuery.addEventListener("change", function (e) {
   S.reducedMotion = e.matches;
-  if (S.reducedMotion) { clearInkHover(); root.classList.remove("has-reveal"); if (S.video) S.video.pause(); syncVideoButton(); }
+  if (S.reducedMotion) {
+    clearInkHover(); root.classList.remove("has-reveal");
+    S.videos.forEach(function (en) { en.video.pause(); });
+    if (S.intro.active) skipIntro();
+  }
 });
 
 async function boot() {
@@ -390,15 +489,20 @@ async function boot() {
     S.chars.forEach(function (el, i) { el.dataset.chIndex = String(i); });
     S.ready = true;
     initReveals();
-    initVideo();
+    initVideos();
     resizeInkCanvas();
     buildWindfield();
     root.classList.add("is-ready");
+    armIntroExit();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { requestAnimationFrame(buildWindfield); }).catch(function () {});
   } catch (err) {
     console.error(err);
     if (window.__fengErrors) window.__fengErrors.push(String(err && err.stack ? err.stack : err));
+    if (S.intro.active) finishIntro();
     root.classList.add("is-ready");
   }
 }
+
+initIntro();
+initAlmanac();
 boot();

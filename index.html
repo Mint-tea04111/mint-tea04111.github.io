@@ -14,6 +14,8 @@
   <link rel="preload" as="image" href="./assets/youngyang-720.webp" imagesrcset="./assets/youngyang-720.webp 720w, ./assets/youngyang.webp 1086w" imagesizes="(max-width: 700px) 86vw, 28vw">
   <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/bodoni-moda-var.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/source-serif-4-var.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/noto-serif-sc-400.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/ibm-plex-mono-400.woff2" crossorigin>
   <link rel="stylesheet" href="./styles.css">
   <script>
     document.documentElement.classList.remove("no-js");
@@ -21,11 +23,26 @@
     window.__fengErrors = [];
     window.addEventListener("error", function (e) { window.__fengErrors.push(e.message || (e.target && (e.target.src || e.target.href)) || "resource error"); }, true);
     window.addEventListener("unhandledrejection", function (e) { window.__fengErrors.push(String(e.reason)); });
+    (function () {
+      var el = document.documentElement;
+      var params = new URLSearchParams(location.search);
+      var forced = params.get("intro") === "1";
+      var skipped = params.get("intro") === "0" || params.get("skipintro") === "1";
+      var hasHash = location.hash.length > 1;
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reduce && (forced || (!skipped && !hasHash))) el.classList.add("is-entering");
+      window.__fengIntroStart = performance.now();
+      window.setTimeout(function () { if (el.classList.contains("is-entering") && !window.__fengIntroDone) { el.classList.remove("is-entering", "is-intro-leaving"); el.classList.add("is-intro-done"); } }, 6000);
+    })();
   </script>
 </head>
 <body id="top">
   <svg class="windfield" id="windfield" aria-hidden="true"></svg>
   <div class="grain" aria-hidden="true"></div>
+
+  <div class="intro" id="intro" aria-hidden="true">
+    <span class="intro__glyph">風</span>
+  </div>
 
   <header class="topbar">
     <span class="topbar__loc">中国中部</span>
@@ -41,7 +58,7 @@
     <section class="hero" id="cover" aria-labelledby="cover-name">
       <div class="hero__folio">
         <span>THE FOUR WINDS</span>
-        <span>一个人的四季小报</span>
+        <span>一份四季小报</span>
       </div>
       <h1 class="hero__stage" id="cover-name" aria-label="Youngyang">
         <span class="hero__word hero__word--young" aria-hidden="true">Young</span>
@@ -52,8 +69,11 @@
       </h1>
       <div class="hero__deck">
         <p class="hero__line">Four seasons, one wind.</p>
-        <span class="hero__star" aria-hidden="true">✳</span>
-        <p class="hero__line hero__line--zh">四季，一个人。</p>
+        <div class="almanac" id="almanac" role="group" aria-label="北京时间与农历">
+          <p class="almanac__clock"><span class="almanac__place">北京时间</span><time id="beijing-clock">--:--:--</time></p>
+          <p class="almanac__date"><time id="beijing-date">----.--.--</time><span id="beijing-weekday">星期—</span></p>
+          <p class="almanac__lunar"><span class="almanac__lunar-label">农历</span><span id="lunar-date">载入中</span></p>
+        </div>
       </div>
     </section>
 
@@ -63,7 +83,6 @@
       <div class="leadband__side">
         <span class="leadband__edition">四季刊</span>
         <span class="leadband__sub">SPRING · SUMMER · AUTUMN · WINTER</span>
-        <span class="leadband__star">✳</span>
       </div>
     </section>
 
@@ -83,7 +102,6 @@
           <p class="rail__label">A PLACE NAMED</p>
           <p class="rail__big">中国<br>中部</p>
           <p class="rail__small">观念落后的乡村</p>
-          <span class="rail__star">✳</span>
         </aside>
       </div>
       <div class="story__foot">
@@ -92,7 +110,7 @@
       </div>
     </article>
 
-    <!-- SUMMER · FRIENDS + THE MOVING PLATE -->
+    <!-- SUMMER · FRIENDS + THE FIRST FIGURE -->
     <article class="story story--summer" id="summer" aria-labelledby="summer-title">
       <div class="wrap">
         <header class="story__head">
@@ -104,19 +122,17 @@
       <div class="summer__band">
         <span class="windmark windmark--summer" aria-hidden="true">風</span>
         <h2 class="summer__title" id="summer-title" aria-label="我的朋友都是Gay佬">我的朋友<br><span class="summer__all">都是</span><em class="summer__gay" aria-hidden="true">Gay</em>佬</h2>
-        <span class="summer__star" aria-hidden="true">✳</span>
       </div>
       <div class="wrap">
         <div class="summer__body">
           <figure class="motion">
             <div class="motion__frame">
-              <video id="nailong" width="1280" height="720" muted loop playsinline preload="metadata" poster="./assets/nailong-poster.jpg" aria-label="网络 meme 奶龙：一段 23 秒的无声动画" aria-describedby="motion-caption">
+              <video id="nailong" width="1280" height="720" muted loop playsinline preload="metadata" poster="./assets/nailong-poster.jpg" aria-label="网络 meme《奶龙的救赎》：一段 23 秒的无声动画" aria-describedby="motion-caption">
                 <source src="./assets/nailong.mp4" type="video/mp4">
               </video>
             </div>
             <figcaption class="motion__caption" id="motion-caption">
-              <span class="motion__eyebrow">MOVING PLATE · 报内动态图版</span>
-              <span class="motion__name">奶龙</span>
+              <span class="motion__name">奶龙的救赎</span>
               <span class="motion__meta">NETWORK MEME · 23 SEC · SILENT</span>
             </figcaption>
           </figure>
@@ -124,7 +140,6 @@
             <p class="side__label">ALL MY FRIENDS ARE</p>
             <p class="side__big">GAY.</p>
             <p class="side__small">一段网络 meme，和本期一起被风吹来。</p>
-            <button class="text-button" id="video-toggle" type="button" aria-controls="nailong" aria-pressed="false">播放动态图版</button>
           </aside>
         </div>
       </div>
@@ -165,17 +180,18 @@
       </div>
     </article>
 
-    <!-- WINTER · ELSEWHERE -->
+    <!-- WINTER · THE TURNING -->
     <article class="story story--winter wrap" id="winter" aria-labelledby="winter-title">
       <header class="story__head">
         <span class="season-mark"><span class="season-mark__char">冬</span><span class="season-mark__en">WINTER</span></span>
         <span class="story__rule"></span>
-        <span class="story__kicker">ELSEWHERE / 别处</span>
+        <span class="story__kicker">THE TURNING / 岁末手记</span>
       </header>
       <span class="windmark windmark--winter" aria-hidden="true">風</span>
       <div class="winter__main">
-        <h2 class="winter__title" id="winter-title" aria-label="GitHub / X / WeChat">
-          <span>GitHub</span> <span class="winter__slash">/</span> <span>X</span> <span class="winter__slash">/</span> <span>WeChat</span>
+        <h2 class="winter__title" id="winter-title">
+          <span class="winter__en" lang="en">To empower friends around me to become their best selves, and turn that <em class="winter__em">ripple of excellence</em> into <em class="winter__em">impact</em> across the nation and the world.</span>
+          <span class="winter__zh" lang="zh-CN">从身边开始，让<span class="winter__mark">优秀</span>发生；由个体连接，让<span class="winter__mark">影响</span>走向世界。</span>
         </h2>
         <div class="seal" aria-hidden="true">
           <span class="seal__name">YOUNGYANG</span>
@@ -189,6 +205,18 @@
           <span class="seal__row">AGE&nbsp;&nbsp;&nbsp; 23</span>
         </div>
       </div>
+      <figure class="wintermeme motion">
+        <div class="motion__frame">
+          <video id="nailong-2" width="960" height="720" muted loop playsinline preload="metadata" poster="./assets/nailong-2-poster.jpg" aria-label="网络 meme 奶龙：一段 22 秒的无声动画" aria-describedby="winter-motion-caption">
+            <source src="./assets/nailong-2.mp4" type="video/mp4">
+          </video>
+        </div>
+        <figcaption class="motion__caption" id="winter-motion-caption">
+          <span class="motion__name">奶龙</span>
+          <span class="motion__meta">NETWORK MEME · 22 SEC · SILENT</span>
+        </figcaption>
+      </figure>
+      <div class="contacts__label" aria-hidden="true">CONNECT / 连接</div>
       <nav class="contacts" aria-label="个人媒体账号">
         <a class="contact contact--github" href="https://github.com/Mint-tea04111" target="_blank" rel="noopener noreferrer" aria-label="GitHub：Mint-tea04111">
           <span class="contact__name">GitHub</span>
@@ -213,13 +241,14 @@
   <footer class="sitefoot">
     <div class="sitefoot__inner">
       <span class="sitefoot__brand"><span class="brand__wind" aria-hidden="true">風</span><span class="brand__hook" aria-hidden="true">OFF THE HOOK</span></span>
-      <p>Four seasons, one wind.<br>一个人的四季小报。</p>
-      <p class="sitefoot__meta">Bodoni Moda · Source Serif 4 · Noto Serif SC<br><a href="#top">回到卷首</a></p>
+      <p>Four seasons, one wind.<br>一份四季小报。</p>
+      <p class="sitefoot__meta">Bodoni Moda · Source Serif 4 · Noto Serif SC<br>农历 6tail/lunar-javascript · MIT<br><a href="#top">回到卷首</a></p>
     </div>
   </footer>
 
   <canvas class="inkfx" id="inkfx" aria-hidden="true"></canvas>
   <div class="sr-only" id="live" aria-live="polite" aria-atomic="true"></div>
+  <script src="./assets/vendor/lunar-javascript/lunar.js"></script>
   <script type="module" src="./app.js"></script>
 </body>
 </html>

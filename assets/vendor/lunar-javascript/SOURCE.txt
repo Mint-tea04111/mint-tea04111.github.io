@@ -1,0 +1,6 @@
+6tail/lunar-javascript — v1.8.2 (published 2026-12-27)
+https://github.com/6tail/lunar-javascript
+License: MIT (see LICENSE.txt)
+Vendored: lunar.js (unmodified distribution build)
+GitHub stars at selection: 1793
+Used for: Asia/Shanghai Gregorian → Chinese lunar date conversion in the hero almanac.

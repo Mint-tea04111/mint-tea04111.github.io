@@ -1,7 +1,7 @@
 {
-  "version": "5.0.0",
-  "name": "Youngyang — 風 / OFF THE HOOK · Miranda 报纸风",
-  "generatedAt": "2026-12-27T19:59:12.000Z",
+  "version": "5.2.0",
+  "name": "Youngyang — 風 / OFF THE HOOK · v5.2 The Turning",
+  "generatedAt": "2026-12-28T00:35:57.955Z",
   "browser": "Microsoft Edge 159.0.4402.78 (headless, CDP)",
   "url": "http://127.0.0.1:4173/",
   "summary": {
@@ -10,12 +10,19 @@
     "sectionsPerViewport": 5,
     "viewportChecks": 12,
     "viewportIssues": 0,
-    "chars": 536,
-    "charsWrapped": 536,
+    "chars": 666,
+    "charsWrapped": 666,
     "textOverflowChars": 0,
     "keyBlockOverlaps": 0,
-    "revealBlocks": 15,
-    "windPaths": 8,
+    "revealBlocks": 16,
+    "windPathsAt1440": 8,
+    "windPathsRange": [
+      7,
+      9
+    ],
+    "screenshots": 13,
+    "words": 113,
+    "wordBreaks": 0,
     "errors": []
   },
   "checks": {
@@ -25,20 +32,41 @@
     "noKeyBlockOverlaps": true,
     "copyExact": true,
     "headingOrder": true,
-    "fontsLoaded": true,
+    "introOnlyGlyph": true,
+    "introClipSafe": true,
+    "introPlays": true,
+    "introClickSkips": true,
+    "introKeySkips": true,
+    "introHashSkips": true,
+    "introReducedMotion": true,
+    "almanacRenders": true,
+    "almanacBeijingTimezone": true,
+    "almanacTicks": true,
+    "fontLoaded": true,
     "fontSubsetComplete": true,
     "charWrapping": true,
+    "wordWrapsIntact": true,
+    "starEmojiRemoved": true,
+    "oldPhraseRemoved": true,
+    "quoteEnglishExact": true,
+    "quoteChineseExact": true,
+    "quoteHierarchySmaller": true,
+    "winterFigureLeftSmall": true,
+    "captionNamesExact": true,
+    "noPauseControls": true,
+    "videoBothMuted": true,
+    "videoSummerAutoplay": true,
+    "videoSecondAutoplay": true,
+    "videoPauseOutOfView": true,
     "inkHoverAllSeasons": true,
     "inkHoverGathersAfterLeave": true,
     "inkHoverSwitch": true,
     "linksStillClickable": true,
     "touchTapScatter": true,
-    "videoAutoplayInView": true,
-    "videoPauseOutOfView": true,
-    "videoToggleWorks": true,
     "scrollRevealsAll": true,
     "reducedMotion": true,
     "nativeScroll": true,
+    "windfieldTracksResize": true,
     "noRuntimeErrors": true
   },
   "fontsCheck": {
@@ -71,12 +99,333 @@
       "chinese": "Noto Serif SC variable 200–900 (text subset)",
       "labels": "IBM Plex Mono 400/500"
     },
-    "layout": "continuous vertical broadsheet; no scroll-snap; no camera world",
-    "windmarks": {
-      "spring": "solid ink 7%",
-      "summer": "parchment 10% reversed on ink band",
-      "autumn": "diagonal hatch clipped to text",
-      "winter": "1.5px outline"
+    "intro": "only 風 on ink, centered; 1500ms hold + 740ms clip lift; no mast, rule, progress, seam or skip copy",
+    "winter": "English statement in Bodoni Moda 48px, Chinese translation 24.768px with two Ember underlines; left-anchored 4:3 figure 520px; caption top-right; CONNECT index kept"
+  },
+  "quote": {
+    "en": "To empower friends around me to become their best selves, and turn that ripple of excellence into impact across the nation and the world.",
+    "zh": "从身边开始，让优秀发生；由个体连接，让影响走向世界。",
+    "enTypography": {
+      "fontSize": "48px",
+      "fontFamily": "\"Bodoni Moda\", \"Noto Serif SC\", \"Songti SC\", SimSun, serif",
+      "lineHeight": "47.52px",
+      "letterSpacing": "-1.536px",
+      "textWrap": "balance"
+    },
+    "zhTypography": {
+      "fontSize": "24.768px",
+      "fontFamily": "\"Noto Serif SC\", \"Songti SC\", SimSun, serif",
+      "lineHeight": "38.3904px",
+      "letterSpacing": "-0.49536px"
+    },
+    "enLinesAt1440": 3,
+    "zhLinesAt1440": 1,
+    "enLinesPerViewport": [
+      [
+        "1920x1080",
+        3
+      ],
+      [
+        "1440x900",
+        3
+      ],
+      [
+        "1366x768",
+        3
+      ],
+      [
+        "1280x720",
+        3
+      ],
+      [
+        "1024x768",
+        3
+      ],
+      [
+        "844x390",
+        3
+      ],
+      [
+        "740x360",
+        3
+      ],
+      [
+        "768x1024",
+        4
+      ],
+      [
+        "430x932",
+        4
+      ],
+      [
+        "390x844",
+        5
+      ],
+      [
+        "375x667",
+        5
+      ],
+      [
+        "320x568",
+        6
+      ]
+    ],
+    "zhLinesPerViewport": [
+      [
+        "1920x1080",
+        1
+      ],
+      [
+        "1440x900",
+        1
+      ],
+      [
+        "1366x768",
+        1
+      ],
+      [
+        "1280x720",
+        1
+      ],
+      [
+        "1024x768",
+        1
+      ],
+      [
+        "844x390",
+        1
+      ],
+      [
+        "740x360",
+        1
+      ],
+      [
+        "768x1024",
+        1
+      ],
+      [
+        "430x932",
+        2
+      ],
+      [
+        "390x844",
+        2
+      ],
+      [
+        "375x667",
+        2
+      ],
+      [
+        "320x568",
+        2
+      ]
+    ],
+    "orangeUnderlineWords": [
+      "优秀",
+      "影响"
+    ]
+  },
+  "almanac": {
+    "source": {
+      "project": "6tail/lunar-javascript",
+      "version": "v1.8.2",
+      "stars": 1793,
+      "license": "MIT",
+      "url": "https://github.com/6tail/lunar-javascript",
+      "vendored": "assets/vendor/lunar-javascript/lunar.js"
+    },
+    "timeZone": "Asia/Shanghai",
+    "utcOffset": "+08:00",
+    "dateKey": "2026-12-28",
+    "dateText": "2026.12.28",
+    "weekday": "星期一",
+    "lunarText": "丙午年 · 冬月二十",
+    "sampleClock": "08:29:56",
+    "timezoneCheck": {
+      "browserZone": "America/Los_Angeles",
+      "browserLocal": "Sun Dec 27 2026 16:29:56 GMT-0800",
+      "shownDate": "2026.12.28",
+      "shownWeekday": "星期一",
+      "shownLunar": "丙午年 · 冬月二十",
+      "shownClock": "08:29:56",
+      "pass": true
+    },
+    "tickCheck": {
+      "before": "08:29:56",
+      "after": "08:29:58",
+      "pass": true
+    },
+    "lunarMethod": "Solar.fromYmd(y,m,d).getLunar() → getYearInGanZhi / getMonthInChinese / getDayInChinese"
+  },
+  "intro": {
+    "normal": {
+      "activeAtReady": true,
+      "elapsedMs": 2260,
+      "done": true,
+      "skipped": false,
+      "holdMs": 1500,
+      "leaveMs": 760,
+      "mid": {
+        "elapsed": 103,
+        "children": 1,
+        "text": "風",
+        "clip": "inset(-20% 100% -20% 0%)",
+        "rect": {
+          "x": 466.53125,
+          "y": 190.45249938964844,
+          "w": 458.640625,
+          "h": 504
+        }
+      },
+      "wheelDuringIntro": [
+        0,
+        0
+      ]
+    },
+    "clickSkip": {
+      "beforeElapsedMs": 262,
+      "afterElapsedMs": 368,
+      "leaving": true,
+      "doneElapsedMs": 1024,
+      "done": true
+    },
+    "keySkip": {
+      "leavingObserved": true,
+      "doneElapsedMs": 1014
+    },
+    "hashSkip": {
+      "skipped": true,
+      "done": true,
+      "landedAt": 3814,
+      "winterTop": 3867
+    },
+    "reduced": {
+      "skipped": true,
+      "done": true
+    },
+    "markup": {
+      "children": 1,
+      "text": "風",
+      "hasMast": false,
+      "hasProgress": false,
+      "hasSeam": false,
+      "hasSkipCopy": false
+    },
+    "clipCheck": {
+      "atElapsedMs": 1113,
+      "withClipPixels": 36144,
+      "withoutClipPixels": 36144,
+      "pixelsIdentical": true,
+      "diffBBox": null,
+      "afterCenterBrightBBox": [
+        479,
+        207,
+        961,
+        692
+      ],
+      "afterCenter": [
+        720,
+        449.5
+      ]
+    },
+    "geometry": {
+      "checkedViewports": [
+        "1920x1080",
+        "1440x900",
+        "1024x768",
+        "844x390",
+        "740x360",
+        "390x844",
+        "320x568"
+      ],
+      "clipping": 0,
+      "rows": [
+        {
+          "vw": 1920,
+          "vh": 1080,
+          "glyph": {
+            "x": 689,
+            "y": 262,
+            "w": 491,
+            "h": 540
+          },
+          "bad": false
+        },
+        {
+          "vw": 1440,
+          "vh": 900,
+          "glyph": {
+            "x": 467,
+            "y": 190,
+            "w": 459,
+            "h": 504
+          },
+          "bad": false
+        },
+        {
+          "vw": 1024,
+          "vh": 768,
+          "glyph": {
+            "x": 310,
+            "y": 178,
+            "w": 363,
+            "h": 399
+          },
+          "bad": false
+        },
+        {
+          "vw": 844,
+          "vh": 390,
+          "glyph": {
+            "x": 309,
+            "y": 83,
+            "w": 199,
+            "h": 218
+          },
+          "bad": false
+        },
+        {
+          "vw": 740,
+          "vh": 360,
+          "glyph": {
+            "x": 276,
+            "y": 87,
+            "w": 164,
+            "h": 180
+          },
+          "bad": false
+        },
+        {
+          "vw": 390,
+          "vh": 844,
+          "glyph": {
+            "x": 102,
+            "y": 330,
+            "w": 163,
+            "h": 179
+          },
+          "bad": false
+        },
+        {
+          "vw": 320,
+          "vh": 568,
+          "glyph": {
+            "x": 71,
+            "y": 196,
+            "w": 155,
+            "h": 170
+          },
+          "bad": false
+        }
+      ]
+    },
+    "behavior": {
+      "clickAnywhereSkips": true,
+      "keyAnySkips": true,
+      "wheelDuringIntro": [
+        0,
+        0
+      ]
     }
   },
   "viewports": {
@@ -87,8 +436,8 @@
       "clientWidth": 1910,
       "clientHeight": 1080,
       "scrollWidth": 1910,
-      "scrollHeight": 4938,
-      "chars": 536,
+      "scrollHeight": 5310,
+      "chars": 666,
       "overflowChars": [],
       "keyBlockOverlaps": {
         "heroYoungPortrait": 0,
@@ -98,10 +447,32 @@
         "summerMotionSide": 0,
         "winterTitleSeal": 0,
         "leadbandGlyphSide": 0,
-        "topbarBrandKind": 0
+        "topbarBrandKind": 0,
+        "deckLineAlmanac": 0,
+        "winterTitleFigure": 0,
+        "winterFrameCaption": 0,
+        "winterFigureContacts": 0,
+        "winterEnZh": 0,
+        "almanacChildren": 0
       },
       "maxKeyBlockOverlap": 0,
       "topbarHeight": 54,
+      "deckHeight": 59,
+      "winterEnLines": 3,
+      "winterZhLines": 1,
+      "winterFrame": {
+        "x": 294,
+        "width": 520,
+        "height": 390
+      },
+      "wordWrapsIntact": true,
+      "windPaths": 9,
+      "windViewBox": "0 0 1920 5311",
+      "reveals": {
+        "total": 16,
+        "shown": 16,
+        "active": true
+      },
       "sections": {
         "cover": {
           "top": 54,
@@ -113,42 +484,47 @@
         },
         "summer": {
           "top": 1774,
-          "h": 1268
+          "h": 1252
         },
         "autumn": {
-          "top": 3041,
+          "top": 3025,
           "h": 930
         },
         "winter": {
-          "top": 3971,
-          "h": 877
+          "top": 3955,
+          "h": 1251
         }
       },
       "headings": [
         {
           "id": "cover-name",
-          "text": "Youngyang",
-          "w": 1312
+          "text": "Young yang",
+          "w": 1312,
+          "h": 661
         },
         {
           "id": "spring-title",
           "text": "23岁，在中国中部一个观念落后的乡村长大",
-          "w": 1043
+          "w": 1043,
+          "h": 280
         },
         {
           "id": "summer-title",
           "text": "我的朋友都是Gay佬",
-          "w": 1782
+          "w": 1772,
+          "h": 347
         },
         {
           "id": "autumn-title",
-          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
-          "w": 1312
+          "text": "连续三天都在 23:30 前睡着， 是个 30% 的 bitch 种族主义者",
+          "w": 1312,
+          "h": 400
         },
         {
           "id": "winter-title",
-          "text": "GitHub/X/WeChat",
-          "w": 1040
+          "text": "To empower friends around me to become their best selves, and turn that ripple of excellence into impact across the nation and the world. 从身边开始，让优秀发生；由个体连接，让影响走向世界。",
+          "w": 1080,
+          "h": 226
         }
       ],
       "errors": []
@@ -160,8 +536,8 @@
       "clientWidth": 1430,
       "clientHeight": 900,
       "scrollWidth": 1430,
-      "scrollHeight": 4801,
-      "chars": 536,
+      "scrollHeight": 5206,
+      "chars": 666,
       "overflowChars": [],
       "keyBlockOverlaps": {
         "heroYoungPortrait": 0,
@@ -171,10 +547,32 @@
         "summerMotionSide": 0,
         "winterTitleSeal": 0,
         "leadbandGlyphSide": 0,
-        "topbarBrandKind": 0
+        "topbarBrandKind": 0,
+        "deckLineAlmanac": 0,
+        "winterTitleFigure": 0,
+        "winterFrameCaption": 0,
+        "winterFigureContacts": 0,
+        "winterEnZh": 0,
+        "almanacChildren": 0
       },
       "maxKeyBlockOverlap": 0,
       "topbarHeight": 54,
+      "deckHeight": 57,
+      "winterEnLines": 3,
+      "winterZhLines": 1,
+      "winterFrame": {
+        "x": 59,
+        "width": 520,
+        "height": 390
+      },
+      "wordWrapsIntact": true,
+      "windPaths": 8,
+      "windViewBox": "0 0 1440 5210",
+      "reveals": {
+        "total": 16,
+        "shown": 16,
+        "active": true
+      },
       "sections": {
         "cover": {
           "top": 54,
@@ -186,42 +584,47 @@
         },
         "summer": {
           "top": 1749,
-          "h": 1216
+          "h": 1200
         },
         "autumn": {
-          "top": 2966,
+          "top": 2950,
           "h": 914
         },
         "winter": {
-          "top": 3879,
-          "h": 833
+          "top": 3863,
+          "h": 1238
         }
       },
       "headings": [
         {
           "id": "cover-name",
-          "text": "Youngyang",
-          "w": 1302
+          "text": "Young yang",
+          "w": 1302,
+          "h": 654
         },
         {
           "id": "spring-title",
           "text": "23岁，在中国中部一个观念落后的乡村长大",
-          "w": 1037
+          "w": 1037,
+          "h": 278
         },
         {
           "id": "summer-title",
           "text": "我的朋友都是Gay佬",
-          "w": 1302
+          "w": 1302,
+          "h": 316
         },
         {
           "id": "autumn-title",
-          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
-          "w": 1302
+          "text": "连续三天都在 23:30 前睡着， 是个 30% 的 bitch 种族主义者",
+          "w": 1302,
+          "h": 400
         },
         {
           "id": "winter-title",
-          "text": "GitHub/X/WeChat",
-          "w": 1040
+          "text": "To empower friends around me to become their best selves, and turn that ripple of excellence into impact across the nation and the world. 从身边开始，让优秀发生；由个体连接，让影响走向世界。",
+          "w": 1070,
+          "h": 226
         }
       ],
       "errors": []
@@ -233,8 +636,8 @@
       "clientWidth": 1356,
       "clientHeight": 768,
       "scrollWidth": 1356,
-      "scrollHeight": 4491,
-      "chars": 536,
+      "scrollHeight": 4902,
+      "chars": 666,
       "overflowChars": [],
       "keyBlockOverlaps": {
         "heroYoungPortrait": 0,
@@ -244,10 +647,32 @@
         "summerMotionSide": 0,
         "winterTitleSeal": 0,
         "leadbandGlyphSide": 0,
-        "topbarBrandKind": 0
+        "topbarBrandKind": 0,
+        "deckLineAlmanac": 0,
+        "winterTitleFigure": 0,
+        "winterFrameCaption": 0,
+        "winterFigureContacts": 0,
+        "winterEnZh": 0,
+        "almanacChildren": 0
       },
       "maxKeyBlockOverlap": 0,
       "topbarHeight": 54,
+      "deckHeight": 55,
+      "winterEnLines": 3,
+      "winterZhLines": 1,
+      "winterFrame": {
+        "x": 56,
+        "width": 520,
+        "height": 390
+      },
+      "wordWrapsIntact": true,
+      "windPaths": 8,
+      "windViewBox": "0 0 1366 4903",
+      "reveals": {
+        "total": 16,
+        "shown": 16,
+        "active": true
+      },
       "sections": {
         "cover": {
           "top": 54,
@@ -259,42 +684,47 @@
         },
         "summer": {
           "top": 1573,
-          "h": 1158
+          "h": 1142
         },
         "autumn": {
-          "top": 2731,
+          "top": 2715,
           "h": 874
         },
         "winter": {
-          "top": 3605,
-          "h": 797
+          "top": 3589,
+          "h": 1210
         }
       },
       "headings": [
         {
           "id": "cover-name",
-          "text": "Youngyang",
-          "w": 1234
+          "text": "Young yang",
+          "w": 1234,
+          "h": 523
         },
         {
           "id": "spring-title",
           "text": "23岁，在中国中部一个观念落后的乡村长大",
-          "w": 983
+          "w": 983,
+          "h": 263
         },
         {
           "id": "summer-title",
           "text": "我的朋友都是Gay佬",
-          "w": 1234
+          "w": 1234,
+          "h": 300
         },
         {
           "id": "autumn-title",
-          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
-          "w": 1234
+          "text": "连续三天都在 23:30 前睡着， 是个 30% 的 bitch 种族主义者",
+          "w": 1234,
+          "h": 378
         },
         {
           "id": "winter-title",
-          "text": "GitHub/X/WeChat",
-          "w": 1006
+          "text": "To empower friends around me to become their best selves, and turn that ripple of excellence into impact across the nation and the world. 从身边开始，让优秀发生；由个体连接，让影响走向世界。",
+          "w": 1004,
+          "h": 215
         }
       ],
       "errors": []
@@ -306,8 +736,8 @@
       "clientWidth": 1270,
       "clientHeight": 720,
       "scrollWidth": 1270,
-      "scrollHeight": 4226,
-      "chars": 536,
+      "scrollHeight": 4642,
+      "chars": 666,
       "overflowChars": [],
       "keyBlockOverlaps": {
         "heroYoungPortrait": 0,
@@ -317,10 +747,32 @@
         "summerMotionSide": 0,
         "winterTitleSeal": 0,
         "leadbandGlyphSide": 0,
-        "topbarBrandKind": 0
+        "topbarBrandKind": 0,
+        "deckLineAlmanac": 0,
+        "winterTitleFigure": 0,
+        "winterFrameCaption": 0,
+        "winterFigureContacts": 0,
+        "winterEnZh": 0,
+        "almanacChildren": 0
       },
       "maxKeyBlockOverlap": 0,
       "topbarHeight": 54,
+      "deckHeight": 53,
+      "winterEnLines": 3,
+      "winterZhLines": 1,
+      "winterFrame": {
+        "x": 52,
+        "width": 520,
+        "height": 390
+      },
+      "wordWrapsIntact": true,
+      "windPaths": 8,
+      "windViewBox": "0 0 1280 4643",
+      "reveals": {
+        "total": 16,
+        "shown": 16,
+        "active": true
+      },
       "sections": {
         "cover": {
           "top": 54,
@@ -332,42 +784,47 @@
         },
         "summer": {
           "top": 1470,
-          "h": 1088
+          "h": 1072
         },
         "autumn": {
-          "top": 2558,
+          "top": 2542,
           "h": 828
         },
         "winter": {
-          "top": 3387,
-          "h": 750
+          "top": 3371,
+          "h": 1168
         }
       },
       "headings": [
         {
           "id": "cover-name",
-          "text": "Youngyang",
-          "w": 1155
+          "text": "Young yang",
+          "w": 1155,
+          "h": 477
         },
         {
           "id": "spring-title",
           "text": "23岁，在中国中部一个观念落后的乡村长大",
-          "w": 920
+          "w": 920,
+          "h": 247
         },
         {
           "id": "summer-title",
           "text": "我的朋友都是Gay佬",
-          "w": 1155
+          "w": 1155,
+          "h": 281
         },
         {
           "id": "autumn-title",
-          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
-          "w": 1155
+          "text": "连续三天都在 23:30 前睡着， 是个 30% 的 bitch 种族主义者",
+          "w": 1155,
+          "h": 355
         },
         {
           "id": "winter-title",
-          "text": "GitHub/X/WeChat",
-          "w": 939
+          "text": "To empower friends around me to become their best selves, and turn that ripple of excellence into impact across the nation and the world. 从身边开始，让优秀发生；由个体连接，让影响走向世界。",
+          "w": 937,
+          "h": 201
         }
       ],
       "errors": []
@@ -379,8 +836,8 @@
       "clientWidth": 1014,
       "clientHeight": 768,
       "scrollWidth": 1014,
-      "scrollHeight": 3645,
-      "chars": 536,
+      "scrollHeight": 4062,
+      "chars": 666,
       "overflowChars": [],
       "keyBlockOverlaps": {
         "heroYoungPortrait": 0,
@@ -390,10 +847,32 @@
         "summerMotionSide": 0,
         "winterTitleSeal": 0,
         "leadbandGlyphSide": 0,
-        "topbarBrandKind": 0
+        "topbarBrandKind": 0,
+        "deckLineAlmanac": 0,
+        "winterTitleFigure": 0,
+        "winterFrameCaption": 0,
+        "winterFigureContacts": 0,
+        "winterEnZh": 0,
+        "almanacChildren": 0
       },
       "maxKeyBlockOverlap": 0,
       "topbarHeight": 54,
+      "deckHeight": 48,
+      "winterEnLines": 3,
+      "winterZhLines": 1,
+      "winterFrame": {
+        "x": 42,
+        "width": 520,
+        "height": 390
+      },
+      "wordWrapsIntact": true,
+      "windPaths": 7,
+      "windViewBox": "0 0 1024 4062",
+      "reveals": {
+        "total": 16,
+        "shown": 16,
+        "active": true
+      },
       "sections": {
         "cover": {
           "top": 54,
@@ -401,46 +880,51 @@
         },
         "spring": {
           "top": 903,
-          "h": 459
+          "h": 457
         },
         "summer": {
-          "top": 1362,
-          "h": 884
+          "top": 1360,
+          "h": 872
         },
         "autumn": {
-          "top": 2246,
+          "top": 2231,
           "h": 695
         },
         "winter": {
-          "top": 2941,
-          "h": 615
+          "top": 2926,
+          "h": 1031
         }
       },
       "headings": [
         {
           "id": "cover-name",
-          "text": "Youngyang",
-          "w": 920
+          "text": "Young yang",
+          "w": 930,
+          "h": 530
         },
         {
           "id": "spring-title",
           "text": "23岁，在中国中部一个观念落后的乡村长大",
-          "w": 719
+          "w": 729,
+          "h": 197
         },
         {
           "id": "summer-title",
           "text": "我的朋友都是Gay佬",
-          "w": 920
+          "w": 930,
+          "h": 225
         },
         {
           "id": "autumn-title",
-          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
-          "w": 920
+          "text": "连续三天都在 23:30 前睡着， 是个 30% 的 bitch 种族主义者",
+          "w": 930,
+          "h": 285
         },
         {
           "id": "winter-title",
-          "text": "GitHub/X/WeChat",
-          "w": 746
+          "text": "To empower friends around me to become their best selves, and turn that ripple of excellence into impact across the nation and the world. 从身边开始，让优秀发生；由个体连接，让影响走向世界。",
+          "w": 756,
+          "h": 162
         }
       ],
       "errors": []
@@ -452,8 +936,8 @@
       "clientWidth": 834,
       "clientHeight": 390,
       "scrollWidth": 834,
-      "scrollHeight": 3497,
-      "chars": 536,
+      "scrollHeight": 4100,
+      "chars": 666,
       "overflowChars": [],
       "keyBlockOverlaps": {
         "heroYoungPortrait": 0,
@@ -463,57 +947,84 @@
         "summerMotionSide": 0,
         "winterTitleSeal": 0,
         "leadbandGlyphSide": 0,
-        "topbarBrandKind": 0
+        "topbarBrandKind": 0,
+        "deckLineAlmanac": 0,
+        "winterTitleFigure": 0,
+        "winterFrameCaption": 0,
+        "winterFigureContacts": 0,
+        "winterEnZh": 0,
+        "almanacChildren": 0
       },
       "maxKeyBlockOverlap": 0,
       "topbarHeight": 54,
+      "deckHeight": 48,
+      "winterEnLines": 3,
+      "winterZhLines": 1,
+      "winterFrame": {
+        "x": 35,
+        "width": 520,
+        "height": 390
+      },
+      "wordWrapsIntact": true,
+      "windPaths": 7,
+      "windViewBox": "0 0 844 4100",
+      "reveals": {
+        "total": 16,
+        "shown": 16,
+        "active": true
+      },
       "sections": {
         "cover": {
           "top": 54,
-          "h": 557
+          "h": 558
         },
         "spring": {
-          "top": 801,
-          "h": 415
+          "top": 802,
+          "h": 387
         },
         "summer": {
-          "top": 1216,
-          "h": 1046
+          "top": 1190,
+          "h": 997
         },
         "autumn": {
-          "top": 2263,
+          "top": 2186,
           "h": 602
         },
         "winter": {
-          "top": 2865,
-          "h": 528
+          "top": 2788,
+          "h": 1190
         }
       },
       "headings": [
         {
           "id": "cover-name",
-          "text": "Youngyang",
-          "w": 755
+          "text": "Young yang",
+          "w": 765,
+          "h": 470
         },
         {
           "id": "spring-title",
           "text": "23岁，在中国中部一个观念落后的乡村长大",
-          "w": 537
+          "w": 547,
+          "h": 163
         },
         {
           "id": "summer-title",
           "text": "我的朋友都是Gay佬",
-          "w": 755
+          "w": 765,
+          "h": 185
         },
         {
           "id": "autumn-title",
-          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
-          "w": 755
+          "text": "连续三天都在 23:30 前睡着， 是个 30% 的 bitch 种族主义者",
+          "w": 765,
+          "h": 234
         },
         {
           "id": "winter-title",
-          "text": "GitHub/X/WeChat",
-          "w": 589
+          "text": "To empower friends around me to become their best selves, and turn that ripple of excellence into impact across the nation and the world. 从身边开始，让优秀发生；由个体连接，让影响走向世界。",
+          "w": 765,
+          "h": 165
         }
       ],
       "errors": []
@@ -525,8 +1036,8 @@
       "clientWidth": 730,
       "clientHeight": 360,
       "scrollWidth": 730,
-      "scrollHeight": 4018,
-      "chars": 536,
+      "scrollHeight": 4394,
+      "chars": 666,
       "overflowChars": [],
       "keyBlockOverlaps": {
         "heroYoungPortrait": 0,
@@ -536,57 +1047,84 @@
         "summerMotionSide": 0,
         "winterTitleSeal": 0,
         "leadbandGlyphSide": 0,
-        "topbarBrandKind": 0
+        "topbarBrandKind": 0,
+        "deckLineAlmanac": 0,
+        "winterTitleFigure": 0,
+        "winterFrameCaption": 0,
+        "winterFigureContacts": 0,
+        "winterEnZh": 0,
+        "almanacChildren": 0
       },
       "maxKeyBlockOverlap": 0,
       "topbarHeight": 47,
+      "deckHeight": 44,
+      "winterEnLines": 3,
+      "winterZhLines": 1,
+      "winterFrame": {
+        "x": 18,
+        "width": 520,
+        "height": 390
+      },
+      "wordWrapsIntact": true,
+      "windPaths": 7,
+      "windViewBox": "0 0 740 4389",
+      "reveals": {
+        "total": 16,
+        "shown": 16,
+        "active": true
+      },
       "sections": {
         "cover": {
           "top": 47,
-          "h": 333
+          "h": 339
         },
         "spring": {
-          "top": 552,
+          "top": 558,
           "h": 543
         },
         "summer": {
-          "top": 1095,
-          "h": 1065
+          "top": 1101,
+          "h": 1016
         },
         "autumn": {
-          "top": 2160,
+          "top": 2117,
           "h": 750
         },
         "winter": {
-          "top": 2909,
-          "h": 958
+          "top": 2867,
+          "h": 1377
         }
       },
       "headings": [
         {
           "id": "cover-name",
-          "text": "Youngyang",
-          "w": 684
+          "text": "Young yang",
+          "w": 694,
+          "h": 257
         },
         {
           "id": "spring-title",
           "text": "23岁，在中国中部一个观念落后的乡村长大",
-          "w": 684
+          "w": 694,
+          "h": 210
         },
         {
           "id": "summer-title",
           "text": "我的朋友都是Gay佬",
-          "w": 684
+          "w": 694,
+          "h": 212
         },
         {
           "id": "autumn-title",
-          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
-          "w": 684
+          "text": "连续三天都在 23:30 前睡着， 是个 30% 的 bitch 种族主义者",
+          "w": 694,
+          "h": 409
         },
         {
           "id": "winter-title",
-          "text": "GitHub/X/WeChat",
-          "w": 684
+          "text": "To empower friends around me to become their best selves, and turn that ripple of excellence into impact across the nation and the world. 从身边开始，让优秀发生；由个体连接，让影响走向世界。",
+          "w": 694,
+          "h": 152
         }
       ],
       "errors": []
@@ -598,8 +1136,8 @@
       "clientWidth": 758,
       "clientHeight": 1024,
       "scrollWidth": 758,
-      "scrollHeight": 3553,
-      "chars": 536,
+      "scrollHeight": 4160,
+      "chars": 666,
       "overflowChars": [],
       "keyBlockOverlaps": {
         "heroYoungPortrait": 0,
@@ -609,10 +1147,32 @@
         "summerMotionSide": 0,
         "winterTitleSeal": 0,
         "leadbandGlyphSide": 0,
-        "topbarBrandKind": 0
+        "topbarBrandKind": 0,
+        "deckLineAlmanac": 0,
+        "winterTitleFigure": 0,
+        "winterFrameCaption": 0,
+        "winterFigureContacts": 0,
+        "winterEnZh": 0,
+        "almanacChildren": 0
       },
       "maxKeyBlockOverlap": 0,
       "topbarHeight": 54,
+      "deckHeight": 48,
+      "winterEnLines": 4,
+      "winterZhLines": 1,
+      "winterFrame": {
+        "x": 31,
+        "width": 520,
+        "height": 390
+      },
+      "wordWrapsIntact": true,
+      "windPaths": 7,
+      "windViewBox": "0 0 768 4161",
+      "reveals": {
+        "total": 16,
+        "shown": 16,
+        "active": true
+      },
       "sections": {
         "cover": {
           "top": 54,
@@ -620,46 +1180,51 @@
         },
         "spring": {
           "top": 987,
-          "h": 402
+          "h": 363
         },
         "summer": {
-          "top": 1389,
-          "h": 984
+          "top": 1351,
+          "h": 929
         },
         "autumn": {
-          "top": 2374,
+          "top": 2279,
           "h": 566
         },
         "winter": {
-          "top": 2940,
-          "h": 509
+          "top": 2846,
+          "h": 1193
         }
       },
       "headings": [
         {
           "id": "cover-name",
-          "text": "Youngyang",
-          "w": 685
+          "text": "Young yang",
+          "w": 685,
+          "h": 672
         },
         {
           "id": "spring-title",
           "text": "23岁，在中国中部一个观念落后的乡村长大",
-          "w": 467
+          "w": 467,
+          "h": 148
         },
         {
           "id": "summer-title",
           "text": "我的朋友都是Gay佬",
-          "w": 685
+          "w": 685,
+          "h": 168
         },
         {
           "id": "autumn-title",
-          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
-          "w": 685
+          "text": "连续三天都在 23:30 前睡着， 是个 30% 的 bitch 种族主义者",
+          "w": 685,
+          "h": 211
         },
         {
           "id": "winter-title",
-          "text": "GitHub/X/WeChat",
-          "w": 522
+          "text": "To empower friends around me to become their best selves, and turn that ripple of excellence into impact across the nation and the world. 从身边开始，让优秀发生；由个体连接，让影响走向世界。",
+          "w": 685,
+          "h": 188
         }
       ],
       "errors": []
@@ -671,8 +1236,8 @@
       "clientWidth": 420,
       "clientHeight": 932,
       "scrollWidth": 420,
-      "scrollHeight": 4135,
-      "chars": 536,
+      "scrollHeight": 4379,
+      "chars": 666,
       "overflowChars": [],
       "keyBlockOverlaps": {
         "heroYoungPortrait": 0,
@@ -682,57 +1247,84 @@
         "summerMotionSide": 0,
         "winterTitleSeal": 0,
         "leadbandGlyphSide": 0,
-        "topbarBrandKind": 0
+        "topbarBrandKind": 0,
+        "deckLineAlmanac": 0,
+        "winterTitleFigure": 0,
+        "winterFrameCaption": 0,
+        "winterFigureContacts": 0,
+        "winterEnZh": 0,
+        "almanacChildren": 0
       },
       "maxKeyBlockOverlap": 0,
       "topbarHeight": 47,
+      "deckHeight": 90,
+      "winterEnLines": 4,
+      "winterZhLines": 2,
+      "winterFrame": {
+        "x": 18,
+        "width": 384,
+        "height": 288
+      },
+      "wordWrapsIntact": true,
+      "windPaths": 7,
+      "windViewBox": "0 0 430 4379",
+      "reveals": {
+        "total": 16,
+        "shown": 16,
+        "active": true
+      },
       "sections": {
         "cover": {
           "top": 47,
-          "h": 636
+          "h": 687
         },
         "spring": {
-          "top": 793,
-          "h": 639
+          "top": 844,
+          "h": 587
         },
         "summer": {
           "top": 1431,
-          "h": 809
+          "h": 761
         },
         "autumn": {
-          "top": 2241,
-          "h": 884
+          "top": 2192,
+          "h": 751
         },
         "winter": {
-          "top": 3124,
-          "h": 860
+          "top": 2944,
+          "h": 1285
         }
       },
       "headings": [
         {
           "id": "cover-name",
-          "text": "Youngyang",
-          "w": 374
+          "text": "Young yang",
+          "w": 384,
+          "h": 559
         },
         {
           "id": "spring-title",
           "text": "23岁，在中国中部一个观念落后的乡村长大",
-          "w": 374
+          "w": 384,
+          "h": 258
         },
         {
           "id": "summer-title",
           "text": "我的朋友都是Gay佬",
-          "w": 374
+          "w": 384,
+          "h": 133
         },
         {
           "id": "autumn-title",
-          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
-          "w": 374
+          "text": "连续三天都在 23:30 前睡着， 是个 30% 的 bitch 种族主义者",
+          "w": 384,
+          "h": 410
         },
         {
           "id": "winter-title",
-          "text": "GitHub/X/WeChat",
-          "w": 374
+          "text": "To empower friends around me to become their best selves, and turn that ripple of excellence into impact across the nation and the world. 从身边开始，让优秀发生；由个体连接，让影响走向世界。",
+          "w": 384,
+          "h": 186
         }
       ],
       "errors": []
@@ -744,8 +1336,8 @@
       "clientWidth": 380,
       "clientHeight": 844,
       "scrollWidth": 380,
-      "scrollHeight": 3982,
-      "chars": 536,
+      "scrollHeight": 4259,
+      "chars": 666,
       "overflowChars": [],
       "keyBlockOverlaps": {
         "heroYoungPortrait": 0,
@@ -755,57 +1347,84 @@
         "summerMotionSide": 0,
         "winterTitleSeal": 0,
         "leadbandGlyphSide": 0,
-        "topbarBrandKind": 0
+        "topbarBrandKind": 0,
+        "deckLineAlmanac": 0,
+        "winterTitleFigure": 0,
+        "winterFrameCaption": 0,
+        "winterFigureContacts": 0,
+        "winterEnZh": 0,
+        "almanacChildren": 0
       },
       "maxKeyBlockOverlap": 0,
       "topbarHeight": 47,
+      "deckHeight": 90,
+      "winterEnLines": 5,
+      "winterZhLines": 2,
+      "winterFrame": {
+        "x": 18,
+        "width": 334,
+        "height": 251
+      },
+      "wordWrapsIntact": true,
+      "windPaths": 7,
+      "windViewBox": "0 0 390 4260",
+      "reveals": {
+        "total": 16,
+        "shown": 16,
+        "active": true
+      },
       "sections": {
         "cover": {
           "top": 47,
-          "h": 600
+          "h": 634
         },
         "spring": {
-          "top": 757,
+          "top": 791,
           "h": 615
         },
         "summer": {
-          "top": 1371,
-          "h": 775
+          "top": 1406,
+          "h": 721
         },
         "autumn": {
-          "top": 2146,
-          "h": 834
+          "top": 2127,
+          "h": 714
         },
         "winter": {
-          "top": 2981,
-          "h": 831
+          "top": 2841,
+          "h": 1248
         }
       },
       "headings": [
         {
           "id": "cover-name",
-          "text": "Youngyang",
-          "w": 334
+          "text": "Young yang",
+          "w": 334,
+          "h": 506
         },
         {
           "id": "spring-title",
           "text": "23岁，在中国中部一个观念落后的乡村长大",
-          "w": 334
+          "w": 334,
+          "h": 286
         },
         {
           "id": "summer-title",
           "text": "我的朋友都是Gay佬",
-          "w": 334
+          "w": 334,
+          "h": 121
         },
         {
           "id": "autumn-title",
-          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
-          "w": 334
+          "text": "连续三天都在 23:30 前睡着， 是个 30% 的 bitch 种族主义者",
+          "w": 334,
+          "h": 373
         },
         {
           "id": "winter-title",
-          "text": "GitHub/X/WeChat",
-          "w": 334
+          "text": "To empower friends around me to become their best selves, and turn that ripple of excellence into impact across the nation and the world. 从身边开始，让优秀发生；由个体连接，让影响走向世界。",
+          "w": 334,
+          "h": 199
         }
       ],
       "errors": []
@@ -817,8 +1436,8 @@
       "clientWidth": 365,
       "clientHeight": 667,
       "scrollWidth": 365,
-      "scrollHeight": 3820,
-      "chars": 536,
+      "scrollHeight": 4095,
+      "chars": 666,
       "overflowChars": [],
       "keyBlockOverlaps": {
         "heroYoungPortrait": 0,
@@ -828,57 +1447,84 @@
         "summerMotionSide": 0,
         "winterTitleSeal": 0,
         "leadbandGlyphSide": 0,
-        "topbarBrandKind": 0
+        "topbarBrandKind": 0,
+        "deckLineAlmanac": 0,
+        "winterTitleFigure": 0,
+        "winterFrameCaption": 0,
+        "winterFigureContacts": 0,
+        "winterEnZh": 0,
+        "almanacChildren": 0
       },
       "maxKeyBlockOverlap": 0,
       "topbarHeight": 47,
+      "deckHeight": 90,
+      "winterEnLines": 5,
+      "winterZhLines": 2,
+      "winterFrame": {
+        "x": 18,
+        "width": 319,
+        "height": 239
+      },
+      "wordWrapsIntact": true,
+      "windPaths": 7,
+      "windViewBox": "0 0 375 4096",
+      "reveals": {
+        "total": 16,
+        "shown": 16,
+        "active": true
+      },
       "sections": {
         "cover": {
           "top": 47,
-          "h": 494
+          "h": 528
         },
         "spring": {
-          "top": 650,
+          "top": 685,
           "h": 603
         },
         "summer": {
-          "top": 1253,
-          "h": 762
+          "top": 1287,
+          "h": 708
         },
         "autumn": {
-          "top": 2015,
-          "h": 816
+          "top": 1996,
+          "h": 700
         },
         "winter": {
-          "top": 2831,
-          "h": 821
+          "top": 2696,
+          "h": 1231
         }
       },
       "headings": [
         {
           "id": "cover-name",
-          "text": "Youngyang",
-          "w": 319
+          "text": "Young yang",
+          "w": 319,
+          "h": 400
         },
         {
           "id": "spring-title",
           "text": "23岁，在中国中部一个观念落后的乡村长大",
-          "w": 319
+          "w": 319,
+          "h": 274
         },
         {
           "id": "summer-title",
           "text": "我的朋友都是Gay佬",
-          "w": 319
+          "w": 319,
+          "h": 117
         },
         {
           "id": "autumn-title",
-          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
-          "w": 319
+          "text": "连续三天都在 23:30 前睡着， 是个 30% 的 bitch 种族主义者",
+          "w": 319,
+          "h": 359
         },
         {
           "id": "winter-title",
-          "text": "GitHub/X/WeChat",
-          "w": 319
+          "text": "To empower friends around me to become their best selves, and turn that ripple of excellence into impact across the nation and the world. 从身边开始，让优秀发生；由个体连接，让影响走向世界。",
+          "w": 319,
+          "h": 197
         }
       ],
       "errors": []
@@ -890,8 +1536,8 @@
       "clientWidth": 310,
       "clientHeight": 568,
       "scrollWidth": 310,
-      "scrollHeight": 3628,
-      "chars": 536,
+      "scrollHeight": 3905,
+      "chars": 666,
       "overflowChars": [],
       "keyBlockOverlaps": {
         "heroYoungPortrait": 0,
@@ -901,57 +1547,84 @@
         "summerMotionSide": 0,
         "winterTitleSeal": 0,
         "leadbandGlyphSide": 0,
-        "topbarBrandKind": 0
+        "topbarBrandKind": 0,
+        "deckLineAlmanac": 0,
+        "winterTitleFigure": 0,
+        "winterFrameCaption": 0,
+        "winterFigureContacts": 0,
+        "winterEnZh": 0,
+        "almanacChildren": 0
       },
       "maxKeyBlockOverlap": 0,
       "topbarHeight": 47,
+      "deckHeight": 90,
+      "winterEnLines": 6,
+      "winterZhLines": 2,
+      "winterFrame": {
+        "x": 18,
+        "width": 264,
+        "height": 198
+      },
+      "wordWrapsIntact": true,
+      "windPaths": 7,
+      "windViewBox": "0 0 320 3906",
+      "reveals": {
+        "total": 16,
+        "shown": 16,
+        "active": true
+      },
       "sections": {
         "cover": {
           "top": 47,
-          "h": 434
+          "h": 469
         },
         "spring": {
-          "top": 591,
+          "top": 626,
           "h": 573
         },
         "summer": {
-          "top": 1163,
-          "h": 722
+          "top": 1198,
+          "h": 668
         },
         "autumn": {
-          "top": 1886,
-          "h": 755
+          "top": 1867,
+          "h": 657
         },
         "winter": {
-          "top": 2641,
-          "h": 787
+          "top": 2523,
+          "h": 1201
         }
       },
       "headings": [
         {
           "id": "cover-name",
-          "text": "Youngyang",
-          "w": 264
+          "text": "Young yang",
+          "w": 264,
+          "h": 341
         },
         {
           "id": "spring-title",
           "text": "23岁，在中国中部一个观念落后的乡村长大",
-          "w": 264
+          "w": 264,
+          "h": 244
         },
         {
           "id": "summer-title",
           "text": "我的朋友都是Gay佬",
-          "w": 264
+          "w": 264,
+          "h": 108
         },
         {
           "id": "autumn-title",
-          "text": "连续三天都在23:30前睡着，是个30%的bitch种族主义者",
-          "w": 264
+          "text": "连续三天都在 23:30 前睡着， 是个 30% 的 bitch 种族主义者",
+          "w": 264,
+          "h": 316
         },
         {
           "id": "winter-title",
-          "text": "GitHub/X/WeChat",
-          "w": 264
+          "text": "To empower friends around me to become their best selves, and turn that ripple of excellence into impact across the nation and the world. 从身边开始，让优秀发生；由个体连接，让影响走向世界。",
+          "w": 264,
+          "h": 221
         }
       ],
       "errors": []
@@ -963,164 +1636,323 @@
         {
           "scene": "cover",
           "char": "o",
-          "index": 21,
+          "index": 19,
           "u": 1,
           "target": 1,
           "hiddenCount": 1,
+          "hovered": "o",
           "afterLeaveHovered": null,
-          "afterLeaveHidden": 0
+          "afterLeaveHidden": 0,
+          "afterLeaveStates": 0
         },
         {
           "scene": "spring",
           "char": "在",
-          "index": 110,
+          "index": 99,
           "u": 1,
           "target": 1,
           "hiddenCount": 1,
+          "hovered": "在",
           "afterLeaveHovered": null,
-          "afterLeaveHidden": 0
+          "afterLeaveHidden": 0,
+          "afterLeaveStates": 0
         },
         {
           "scene": "summer",
           "char": "我",
-          "index": 188,
+          "index": 176,
           "u": 1,
           "target": 1,
           "hiddenCount": 1,
+          "hovered": "我",
           "afterLeaveHovered": null,
-          "afterLeaveHidden": 0
+          "afterLeaveHidden": 0,
+          "afterLeaveStates": 0
         },
         {
           "scene": "autumn",
           "char": "3",
-          "index": 322,
+          "index": 278,
           "u": 1,
           "target": 1,
           "hiddenCount": 1,
+          "hovered": "3",
           "afterLeaveHovered": null,
-          "afterLeaveHidden": 0
+          "afterLeaveHidden": 0,
+          "afterLeaveStates": 0
         },
         {
           "scene": "winter",
-          "char": "G",
-          "index": 459,
+          "char": "优",
+          "index": 507,
           "u": 1,
           "target": 1,
           "hiddenCount": 1,
+          "hovered": "优",
           "afterLeaveHovered": null,
-          "afterLeaveHidden": 0
+          "afterLeaveHidden": 0,
+          "afterLeaveStates": 0
         }
       ],
       "switch": {
-        "from": "在",
-        "fromIndex": 110,
-        "to": "观",
-        "toIndex": 117,
-        "midStateCount": 2,
-        "midStates": [
+        "mid": [
           {
             "text": "在",
-            "u": 0.571,
+            "index": 99,
+            "u": 0.595,
             "target": 0
           },
           {
             "text": "观",
-            "u": 0.556,
+            "index": 106,
+            "u": 0.524,
             "target": 1
           }
         ],
-        "settledStateCount": 1,
-        "settledText": "观"
+        "settled": [
+          {
+            "text": "观",
+            "index": 106,
+            "u": 1,
+            "target": 1
+          }
+        ]
       },
       "leave": {
         "hovered": null,
         "states": 0,
-        "opacityStains": 0
-      },
-      "maxScatterPoints": null
+        "hidden": 0
+      }
     },
     "links": {
-      "scene": "winter",
-      "hoverChar": "G",
-      "index": 459,
-      "elementUnderPointer": "SPAN.ch",
-      "anchor": "https://github.com/Mint-tea04111",
-      "target": "_blank",
-      "rel": "noopener noreferrer",
-      "clickObserved": true
-    },
-    "video": {
-      "duration": 23.533333,
-      "readyState": 4,
-      "inView": {
-        "paused": false,
-        "inView": true,
-        "toggle": "暂停动态图版",
-        "currentTimeAfter700ms": 1.9438
+      "target": {
+        "text": "G",
+        "index": 589,
+        "x": 80.8984375,
+        "y": 537.770263671875,
+        "w": 43.734375,
+        "h": 55.4375
       },
-      "outOfView": {
-        "paused": true,
-        "inView": false,
-        "toggle": "播放动态图版"
+      "hover": {
+        "hovered": {
+          "index": 589,
+          "text": "G"
+        },
+        "hidden": 1,
+        "at": {
+          "tag": "SPAN",
+          "cls": "ch",
+          "href": "https://github.com/Mint-tea04111"
+        },
+        "states": 1
       },
-      "toggle1": {
-        "paused": true,
-        "userPaused": true,
-        "toggle": "播放动态图版",
-        "ariaPressed": "false"
+      "clicked": {
+        "href": "https://github.com/Mint-tea04111",
+        "target": "_blank",
+        "rel": "noopener noreferrer",
+        "defaultPrevented": true
+      }
+    },
+    "touch": {
+      "afterTap": {
+        "hovered": {
+          "index": 99,
+          "text": "在"
+        },
+        "states": [
+          {
+            "text": "在",
+            "index": 99,
+            "u": 0.71,
+            "target": 1
+          }
+        ]
       },
-      "toggle2": {
-        "paused": false,
-        "userPaused": false,
-        "toggle": "暂停动态图版",
-        "ariaPressed": "true"
-      },
-      "toggleChars": 6
-    },
-    "reveals": {
-      "blocks": 15,
-      "afterScrollThrough": 15,
-      "allShown": true,
-      "scrollStep": 620,
-      "scrollEnd": 3905
-    },
-    "reducedMotion": {
-      "emulated": true,
-      "reducedMotion": true,
-      "revealBlocks": 0,
-      "revealActive": false,
-      "videoPausedAfterSummer": true,
-      "inkHoverStates": 0,
-      "errors": []
-    },
-    "touchTap": {
-      "scene": "spring",
-      "char": "在",
-      "index": 110,
-      "uAtRead": 1,
       "afterTimer": {
         "hovered": null,
-        "target": 0,
-        "u": 0.571
+        "states": [
+          {
+            "text": "在",
+            "index": 99,
+            "u": 0.143,
+            "target": 0
+          }
+        ]
       },
-      "afterAutoGather": {
-        "states": 0,
+      "afterGather": {
+        "hovered": null,
+        "states": [],
         "hidden": 0
       },
       "touchScroll": {
-        "from": 368,
-        "to": 623
+        "from": 791,
+        "to": 1056,
+        "moved": 265
+      }
+    },
+    "reveals": {
+      "blocks": 16,
+      "initialShown": 0,
+      "afterScrollThrough": 16,
+      "allShown": true,
+      "step": 600,
+      "endScrollY": 4309
+    },
+    "videos": {
+      "initial": [
+        {
+          "id": "nailong",
+          "paused": true,
+          "muted": true,
+          "currentTime": 0,
+          "readyState": 4,
+          "duration": 23.533333,
+          "inView": false
+        },
+        {
+          "id": "nailong-2",
+          "paused": true,
+          "muted": true,
+          "currentTime": 0,
+          "readyState": 4,
+          "duration": 22.333333,
+          "inView": false
+        }
+      ],
+      "summer": [
+        {
+          "id": "nailong",
+          "paused": false,
+          "muted": true,
+          "currentTime": 0.9743,
+          "readyState": 4,
+          "duration": 23.533333,
+          "inView": true
+        },
+        {
+          "id": "nailong-2",
+          "paused": true,
+          "muted": true,
+          "currentTime": 0,
+          "readyState": 4,
+          "duration": 22.333333,
+          "inView": false
+        }
+      ],
+      "autumn": [
+        {
+          "id": "nailong",
+          "paused": true,
+          "muted": true,
+          "currentTime": 0.9795,
+          "readyState": 4,
+          "duration": 23.533333,
+          "inView": false
+        },
+        {
+          "id": "nailong-2",
+          "paused": true,
+          "muted": true,
+          "currentTime": 0,
+          "readyState": 4,
+          "duration": 22.333333,
+          "inView": false
+        }
+      ],
+      "winter": [
+        {
+          "id": "nailong",
+          "paused": true,
+          "muted": true,
+          "currentTime": 0.9795,
+          "readyState": 4,
+          "duration": 23.533333,
+          "inView": false
+        },
+        {
+          "id": "nailong-2",
+          "paused": false,
+          "muted": true,
+          "currentTime": 1.0838,
+          "readyState": 4,
+          "duration": 22.333333,
+          "inView": true
+        }
+      ],
+      "topAgain": [
+        {
+          "id": "nailong",
+          "paused": true,
+          "muted": true,
+          "currentTime": 0.9795,
+          "readyState": 4,
+          "duration": 23.533333,
+          "inView": false
+        },
+        {
+          "id": "nailong-2",
+          "paused": true,
+          "muted": true,
+          "currentTime": 1.0946,
+          "readyState": 4,
+          "duration": 22.333333,
+          "inView": false
+        }
+      ],
+      "controls": {
+        "buttons": 0,
+        "ariaControls": 0,
+        "controls": [
+          false,
+          false
+        ],
+        "autoplayAttr": [
+          false,
+          false
+        ],
+        "mutedDefault": [
+          true,
+          true
+        ]
       }
     },
     "naturalScroll": {
-      "wheelFrom": 50,
-      "afterFirstWheel": 290,
-      "afterSecondWheel": 530,
+      "wheelFrom": 0,
+      "afterFirstWheel": 240,
+      "afterSecondWheel": 480,
       "snaps": false
+    },
+    "reducedMotion": {
+      "emulated": true,
+      "reduceFeature": true,
+      "introSkipped": true,
+      "revealBlocks": 0,
+      "revealActive": false,
+      "videosPaused": true,
+      "inkHoverStates": 0,
+      "errors": []
+    },
+    "wordWrap": {
+      "wrappers": 113,
+      "broken": 0,
+      "strategy": "printable-ASCII runs inside inline-block .word; per-letter .ch kept inside"
     },
     "resize": {
       "viewports": 12,
-      "errors": 0
+      "errors": 0,
+      "windPathsRange": [
+        7,
+        9
+      ]
+    },
+    "intro": {
+      "clickAnywhereSkips": true,
+      "keyAnySkips": true,
+      "scrollLockedDuringIntro": true,
+      "wheelDuringIntro": [
+        0,
+        0
+      ]
     }
   },
   "screenshots": [
@@ -1128,6 +1960,7 @@
     "qa/screens/desktop-1440-cover.png",
     "qa/screens/desktop-1440-full.png",
     "qa/screens/desktop-1440-hover.png",
+    "qa/screens/desktop-1440-intro.png",
     "qa/screens/desktop-1440-spring.png",
     "qa/screens/desktop-1440-summer.png",
     "qa/screens/desktop-1440-winter.png",
